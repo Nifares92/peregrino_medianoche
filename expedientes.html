@@ -202,7 +202,7 @@
                 </h1>
 
                 <p class="font-playfair italic text-sm sm:text-xl text-silverMuted max-w-3xl mx-auto leading-relaxed mb-8 px-2">
-                    «Cada miércoles a medianoche se rompe un nuevo sello. Los expedientes de los Capítulos 1, 2 y 3 ya han salido de las sombras; el resto permanece bajo custodia.»
+                    «Cada miércoles a medianoche se rompe un nuevo sello. Los expedientes de los Capítulos 1, 2, 3 y 4 ya han salido de las sombras; el resto permanece bajo custodia.»
                 </p>
 
                 <div class="max-w-md mx-auto h-6 opacity-80" aria-hidden="true">
@@ -214,11 +214,11 @@
 
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl mx-auto mt-8 text-left">
                     <div class="rounded-xl bg-midnight/90 border border-electric/40 p-3.5 shadow-spectral">
-                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-electric">3 de 12</span>
+                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-electric">4 de 12</span>
                         <span class="text-[11px] text-bone uppercase tracking-wider">Desclasificados</span>
                     </div>
                     <div class="rounded-xl bg-midnight/85 border border-spectral/20 p-3.5">
-                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-silverMuted">9</span>
+                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-silverMuted">8</span>
                         <span class="text-[11px] text-silverMuted uppercase tracking-wider">Sellados / Próximos</span>
                     </div>
                     <div class="rounded-xl bg-midnight/85 border border-spectral/20 p-3.5">
@@ -226,7 +226,7 @@
                         <span class="text-[11px] text-silverMuted uppercase tracking-wider">Serafín</span>
                     </div>
                     <div class="rounded-xl bg-midnight/85 border border-spectral/20 p-3.5">
-                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-spectral">02 DIC 2026</span>
+                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-spectral">09 DIC 2026</span>
                         <span class="text-[11px] text-silverMuted uppercase tracking-wider">Próxima Apertura</span>
                     </div>
                 </div>
@@ -244,15 +244,15 @@
                             Todos (12)
                         </button>
                         <button type="button" data-filter="unlocked" class="filter-btn px-4 py-2 rounded-xl text-xs font-cinzel tracking-wider uppercase bg-slateCard border border-spectral/25 text-silverMuted hover:text-electric hover:border-electric/50 transition-all">
-                            Desclasificados (3)
+                            Desclasificados (4)
                         </button>
                         <button type="button" data-filter="locked" class="filter-btn px-4 py-2 rounded-xl text-xs font-cinzel tracking-wider uppercase bg-slateCard border border-spectral/25 text-silverMuted hover:text-electric hover:border-electric/50 transition-all">
-                            Clasificados / Próximos (9)
+                            Clasificados / Próximos (8)
                         </button>
                     </div>
 
                     <div class="text-xs font-cinzel tracking-widest uppercase text-silverMuted">
-                        <span id="resultsCount">3 de 12 Expedientes Desclasificados</span>
+                        <span id="resultsCount">4 de 12 Expedientes Desclasificados</span>
                     </div>
                 </div>
             </div>
@@ -300,8 +300,17 @@
          JAVASCRIPT
          ===================================================================== -->
     <script>
-        // Capítulos Desclasificados (Capítulo 3 arriba, Capítulo 2 y Capítulo 1 debajo)
+        // Capítulos Desclasificados (Capítulo 4 arriba, seguidos del 3, 2 y 1)
         const UNLOCKED_DOSSIERS = [
+            {
+                id: 'EXP-04',
+                chapter: 'CAPÍTULO 4',
+                releaseDate: '02 Dic 2026',
+                category: 'Zona Ciega, Atención y Crónica Negra',
+                title: 'Zona Ciega, Vigilancia en la Penumbra y la Sombra de BTK',
+                summary: 'Ceguera por desatención, visión en túnel, maniobras de señuelo y el expediente criminal de Dennis Rader (BTK) en Wichita, junto a sus espejos en la literatura y el cine.',
+                detailUrl: 'expediente-04.html'
+            },
             {
                 id: 'EXP-03',
                 chapter: 'CAPÍTULO 3',
@@ -332,7 +341,6 @@
         ];
 
         const LOCKED_DOSSIERS = [
-            { id: 'EXP-04', chapter: 'CAPÍTULO 4', unlockDate: '02 Dic 2026' },
             { id: 'EXP-05', chapter: 'CAPÍTULO 5', unlockDate: '09 Dic 2026' },
             { id: 'EXP-06', chapter: 'CAPÍTULO 6', unlockDate: '16 Dic 2026' },
             { id: 'EXP-NAV', chapter: 'ESPECIAL NAVIDAD', unlockDate: '25 Dic 2026' },
@@ -442,13 +450,13 @@
             if (currentFilter === 'all') {
                 html += UNLOCKED_DOSSIERS.map(buildUnlockedCardHTML).join('');
                 html += LOCKED_DOSSIERS.map(buildLockedCardHTML).join('');
-                resultsCount.textContent = '3 de 12 Expedientes Desclasificados';
+                resultsCount.textContent = '4 de 12 Expedientes Desclasificados';
             } else if (currentFilter === 'unlocked') {
                 html += UNLOCKED_DOSSIERS.map(buildUnlockedCardHTML).join('');
-                resultsCount.textContent = 'Mostrando 3 expedientes desclasificados';
+                resultsCount.textContent = 'Mostrando 4 expedientes desclasificados';
             } else if (currentFilter === 'locked') {
                 html += LOCKED_DOSSIERS.map(buildLockedCardHTML).join('');
-                resultsCount.textContent = 'Mostrando 9 expedientes clasificados pendientes de emisión';
+                resultsCount.textContent = 'Mostrando 8 expedientes clasificados pendientes de emisión';
             }
             dossiersGrid.innerHTML = html;
         }
@@ -461,7 +469,7 @@
                     b.classList.add('bg-slateCard', 'border', 'border-spectral/25', 'text-silverMuted');
                 });
                 btn.classList.add('active', 'bg-gradient-to-r', 'from-spectral', 'to-electric', 'text-abyss', 'font-bold', 'shadow-spectral');
-                b.classList.remove('bg-slateCard', 'border', 'border-spectral/25', 'text-silverMuted');
+                btn.classList.remove('bg-slateCard', 'border', 'border-spectral/25', 'text-silverMuted');
                 renderDossiersGrid();
             });
         });
