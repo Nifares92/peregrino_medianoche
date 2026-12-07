@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Las Voces | El Peregrino de la Medianoche</title>
-    <meta name="description" content="Quiénes habitan la penumbra en El Peregrino de la Medianoche. Conoce a Serafín, el guía y narrador principal del podcast.">
+    <meta name="description" content="Quiénes habitan la penumbra en El Peregrino de la Medianoche. Conoce a Serafín, director y voz principal, y a las voces que participan como Sito P.R.">
     
     <!-- Google Fonts: Cinzel, Playfair Display e Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -129,7 +129,7 @@
     <canvas id="atmosphereCanvas" class="fixed inset-0 pointer-events-none z-0 opacity-65"></canvas>
 
     <!-- =====================================================================
-         1. BARRA DE NAVEGACIÓN SUPERIOR
+1. BARRA DE NAVEGACIÓN SUPERIOR
          ===================================================================== -->
     <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-abyss/85 backdrop-blur-md border-b border-spectral/15">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -183,7 +183,7 @@
     </header>
 
     <!-- =====================================================================
-         2. CABECERA DE LAS VOCES
+2. CABECERA DE LAS VOCES
          ===================================================================== -->
     <main class="relative z-10">
         <section class="relative pt-32 pb-14 border-b border-spectral/15 overflow-hidden">
@@ -214,11 +214,12 @@
         </section>
 
         <!-- =====================================================================
-               3. TARJETA PRINCIPAL ACTIVA: SERAFÍN
+3. TARJETAS DE VOCES: SERAFÍN (DIRECTOR) Y SITO P.R. (VOZ PARTICIPANTE)
                ===================================================================== -->
         <section class="py-14 sm:py-16">
             <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
                 
+                <!-- VOZ 01: SERAFÍN -->
                 <article class="noir-card-active rounded-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 shadow-card-dark">
                     <!-- COLUMNA IZQUIERDA: Imagen a toda altura -->
                     <div class="lg:col-span-5 relative min-h-[380px] lg:min-h-full bg-gradient-to-b from-[#0e203b] via-[#081222] to-[#05080f] border-b lg:border-b-0 lg:border-r border-spectral/25 flex flex-col justify-between overflow-hidden">
@@ -234,7 +235,7 @@
 
                         <!-- Imagen principal ocupando todo el bloque -->
                         <div class="absolute inset-0 w-full h-full z-10">
-                            <img src="voz-serafin.jpg" alt="Serafín - El Peregrino de la Medianoche" class="w-full h-full object-cover filter grayscale-[0.15] brightness-105">
+                            <img src="voz-serafin.jpg" alt="Serafín - Director y narrador de El Peregrino de la Medianoche" class="w-full h-full object-cover filter grayscale-[0.15] brightness-105">
                         </div>
 
                         <!-- Gradiente inferior decorativo opcional para fundir con el borde -->
@@ -245,7 +246,7 @@
                     <div class="lg:col-span-7 p-6 sm:p-9 flex flex-col justify-between">
                         <div>
                             <span class="text-xs font-cinzel tracking-[0.22em] text-spectral uppercase block mb-2">
-                                El Guía y Narrador · Voz Principal
+                                Director del Podcast · Guía y Narrador
                             </span>
 
                             <h2 class="font-cinzel text-2xl sm:text-4xl font-extrabold silver-metallic tracking-[0.06em] mb-4">
@@ -253,7 +254,7 @@
                             </h2>
 
                             <p class="text-silverMuted text-sm sm:text-base leading-relaxed mb-5">
-                                Actualmente <strong class="text-bone font-medium">Serafín es la única voz activa</strong> de <em>El Peregrino de la Medianoche</em>. Es el encargado de recibir a los oyentes en el ritual de apertura, dar vida e interpretación a los relatos dramatizados y conducir la inmersión posterior hacia las raíces psicológicas, neurobiológicas, literarias y criminológicas de cada miedo.
+                                <strong class="text-bone font-medium">Serafín dirige y presenta</strong> <em>El Peregrino de la Medianoche</em>. Es quien abre cada noche el programa, da voz a los relatos dramatizados y conduce la inmersión hacia las raíces psicológicas, neurobiológicas, literarias y criminológicas de cada miedo, contando con voces que participan en los distintos actos.
                             </p>
 
                             <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mb-6">
@@ -267,7 +268,7 @@
                                 </div>
                                 <div class="rounded-xl bg-abyss/80 border border-spectral/20 p-3">
                                     <span class="block font-cinzel text-[11px] text-spectral uppercase tracking-wider">Dirección</span>
-                                    <span class="text-xs text-bone font-medium">Guion y Atmósfera</span>
+                                    <span class="text-xs text-bone font-medium">Dirección, Guion y Voz</span>
                                 </div>
                             </div>
 
@@ -282,6 +283,75 @@
                             </a>
                             <a href="contacto.html" class="w-full sm:w-auto px-5 py-3 rounded-xl bg-abyss border border-spectral/35 text-bone font-cinzel text-xs tracking-[0.12em] uppercase hover:border-spectral hover:text-spectral transition-all text-center">
                                 Escribir a Serafín
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- VOZ 02: SITO P.R. -->
+                <article class="noir-card-active rounded-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 shadow-card-dark">
+                    <!-- COLUMNA IZQUIERDA: Imagen a toda altura -->
+                    <div class="lg:col-span-5 relative min-h-[380px] lg:min-h-full bg-gradient-to-b from-[#0e203b] via-[#081222] to-[#05080f] border-b lg:border-b-0 lg:border-r border-spectral/25 flex flex-col justify-between overflow-hidden">
+                        
+                        <!-- Cabecera superpuesta con etiquetas (VOZ 02 y Voz Participante) -->
+                        <div class="absolute top-0 inset-x-0 z-20 p-5 flex items-center justify-between text-[11px] font-cinzel tracking-widest uppercase bg-gradient-to-b from-abyss/90 to-transparent">
+                            <span class="px-2.5 py-1 rounded forensic-stamp text-spectral">VOZ 02</span>
+                            <span class="px-2.5 py-1 rounded-full bg-spectral/15 text-electric border border-spectral/35 flex items-center gap-1.5">
+                                <span class="w-1.5 h-1.5 rounded-full bg-spectral"></span>
+                                Voz Participante
+                            </span>
+                        </div>
+
+                        <!-- Imagen principal ocupando todo el bloque -->
+                        <div class="absolute inset-0 w-full h-full z-10">
+                            <img src="voz-sito-pr.jpg" alt="Sito P.R. - Voz participante en El Peregrino de la Medianoche" class="w-full h-full object-cover filter grayscale-[0.15] brightness-105">
+                        </div>
+
+                        <!-- Gradiente inferior decorativo opcional para fundir con el borde -->
+                        <div class="absolute bottom-0 inset-x-0 h-16 bg-gradient-to-t from-abyss/80 to-transparent z-15 pointer-events-none"></div>
+                    </div>
+
+                    <!-- COLUMNA DERECHA: Información -->
+                    <div class="lg:col-span-7 p-6 sm:p-9 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-cinzel tracking-[0.22em] text-spectral uppercase block mb-2">
+                                Voz Participante · Acto I y Acto II
+                            </span>
+
+                            <h2 class="font-cinzel text-2xl sm:text-4xl font-extrabold silver-metallic tracking-[0.06em] mb-4">
+                                SITO P.R.
+                            </h2>
+
+                            <p class="text-silverMuted text-sm sm:text-base leading-relaxed mb-5">
+                                <strong class="text-bone font-medium">Sito P.R.</strong> es una de las voces que participan en el <strong class="text-bone font-medium">Acto I y el Acto II</strong> de <em>El Peregrino de la Medianoche</em>. Es escritor y poeta, autor de las novelas <em class="text-bone">Sombras en el olvido</em>, <em class="text-bone">Las lágrimas del poder</em> y <em class="text-bone">La verdad dormida</em>, entre otras, así como del poemario <em class="text-bone">Al compás del viento</em> y otros poemarios.
+                            </p>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mb-6">
+                                <div class="rounded-xl bg-abyss/80 border border-spectral/20 p-3">
+                                    <span class="block font-cinzel text-[11px] text-spectral uppercase tracking-wider">Acto I</span>
+                                    <span class="text-xs text-bone font-medium">Participación en Acto I</span>
+                                </div>
+                                <div class="rounded-xl bg-abyss/80 border border-spectral/20 p-3">
+                                    <span class="block font-cinzel text-[11px] text-spectral uppercase tracking-wider">Acto II</span>
+                                    <span class="text-xs text-bone font-medium">Participación en Acto II</span>
+                                </div>
+                                <div class="rounded-xl bg-abyss/80 border border-spectral/20 p-3">
+                                    <span class="block font-cinzel text-[11px] text-spectral uppercase tracking-wider">Autor</span>
+                                    <span class="text-xs text-bone font-medium">Novelas y Poemarios</span>
+                                </div>
+                            </div>
+
+                            <blockquote class="rounded-xl bg-abyss/90 border-l-2 border-spectral p-4 sm:p-5 font-playfair italic text-sm sm:text-base text-bone/95 leading-relaxed">
+                                «Autor de novelas como Sombras en el olvido, Las lágrimas del poder y La verdad dormida, además del poemario Al compás del viento y otros poemarios, su voz se suma al programa en el Acto I y el Acto II.»
+                            </blockquote>
+                        </div>
+
+                        <div class="pt-6 mt-6 border-t border-spectral/20 flex flex-wrap items-center gap-3">
+                            <a href="https://www.facebook.com/p/La-Verdad-Dormida-100072240805353/" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-5 py-3 rounded-xl bg-gradient-to-r from-spectral to-electric text-abyss font-cinzel font-bold text-xs tracking-[0.14em] uppercase shadow-spectral hover:brightness-110 transition-all text-center">
+                                Ver La Verdad Dormida ↗
+                            </a>
+                            <a href="episodios.html" class="w-full sm:w-auto px-5 py-3 rounded-xl bg-abyss border border-spectral/35 text-bone font-cinzel text-xs tracking-[0.12em] uppercase hover:border-spectral hover:text-spectral transition-all text-center">
+                                Explorar Episodios
                             </a>
                         </div>
                     </div>
@@ -320,7 +390,7 @@
                         </div>
 
                         <p class="text-xs sm:text-sm text-silverMuted max-w-xl leading-relaxed px-2">
-                            Espacio reservado para futuras voces invitadas y colaboradores documentales, que se desbloquearán en próximos capítulos de la temporada.
+                            Espacio reservado para futuras voces que participen en los próximos capítulos de la temporada.
                         </p>
                     </div>
                 </article>
@@ -329,7 +399,7 @@
     </main>
 
     <!-- =====================================================================
-         5. FOOTER
+5. FOOTER
          ===================================================================== -->
     <footer class="relative z-10 bg-abyss border-t border-spectral/15 py-12 sm:py-14">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
