@@ -5,19 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>El Archivo de Expedientes | El Peregrino de la Medianoche</title>
     <meta name="description" content="Archivo clasificado de casos reales, síndromes neurobiológicos, crónica negra y espejos literarios de El Peregrino de la Medianoche.">
-    <!-- Favicon -->
-    <link rel="icon" type="image/jpeg" href="logo.jpg">
-    <link rel="shortcut icon" type="image/jpeg" href="logo.jpg">
-    <link rel="apple-touch-icon" href="logo.jpg">
-
-    <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-5P2M2RR4');</script>
-    <!-- End Google Tag Manager -->
-
+    
     <!-- Google Fonts: Cinzel, Playfair Display e Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -138,16 +126,11 @@
 </head>
 <body class="font-sans antialiased selection:bg-spectral/30 selection:text-electric">
 
-    <!-- Google Tag Manager (noscript) -->
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5P2M2RR4"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-    <!-- End Google Tag Manager (noscript) -->
-
     <!-- Lienzo atmosférico -->
     <canvas id="atmosphereCanvas" class="fixed inset-0 pointer-events-none z-0 opacity-65"></canvas>
 
     <!-- =====================================================================
-1. BARRA DE NAVEGACIÓN SUPERIOR
+         1. BARRA DE NAVEGACIÓN SUPERIOR
          ===================================================================== -->
     <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-abyss/85 backdrop-blur-md border-b border-spectral/15">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -201,7 +184,7 @@
     </header>
 
     <!-- =====================================================================
-2. CABECERA DEL ARCHIVO CLASIFICADO
+         2. CABECERA DEL ARCHIVO CLASIFICADO
          ===================================================================== -->
     <main class="relative z-10">
         <section class="relative pt-32 pb-14 border-b border-spectral/15 overflow-hidden">
@@ -219,7 +202,7 @@
                 </h1>
 
                 <p class="font-playfair italic text-sm sm:text-xl text-silverMuted max-w-3xl mx-auto leading-relaxed mb-8 px-2">
-                    «Cada miércoles a medianoche se rompe un nuevo sello. Los expedientes de los Capítulos 1, 2, 3 y 4 ya han salido de las sombras; el resto permanece bajo custodia.»
+                    «Cada miércoles a medianoche se rompe un nuevo sello. Los expedientes de los Capítulos 1 a 5 ya han salido de las sombras; el resto permanece bajo custodia.»
                 </p>
 
                 <div class="max-w-md mx-auto h-6 opacity-80" aria-hidden="true">
@@ -231,11 +214,11 @@
 
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl mx-auto mt-8 text-left">
                     <div class="rounded-xl bg-midnight/90 border border-electric/40 p-3.5 shadow-spectral">
-                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-electric">4 de 12</span>
+                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-electric">5 de 12</span>
                         <span class="text-[11px] text-bone uppercase tracking-wider">Desclasificados</span>
                     </div>
                     <div class="rounded-xl bg-midnight/85 border border-spectral/20 p-3.5">
-                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-silverMuted">8</span>
+                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-silverMuted">7</span>
                         <span class="text-[11px] text-silverMuted uppercase tracking-wider">Sellados / Próximos</span>
                     </div>
                     <div class="rounded-xl bg-midnight/85 border border-spectral/20 p-3.5">
@@ -243,7 +226,7 @@
                         <span class="text-[11px] text-silverMuted uppercase tracking-wider">Serafín</span>
                     </div>
                     <div class="rounded-xl bg-midnight/85 border border-spectral/20 p-3.5">
-                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-spectral">09 DIC 2026</span>
+                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-spectral">16 DIC 2026</span>
                         <span class="text-[11px] text-silverMuted uppercase tracking-wider">Próxima Apertura</span>
                     </div>
                 </div>
@@ -251,7 +234,7 @@
         </section>
 
         <!-- =====================================================================
-3. BARRA DE FILTRADO
+             3. BARRA DE FILTRADO
              ===================================================================== -->
         <section class="py-6 bg-midnight/75 border-b border-spectral/15 sticky top-20 z-30 backdrop-blur-md">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -261,22 +244,22 @@
                             Todos (12)
                         </button>
                         <button type="button" data-filter="unlocked" class="filter-btn px-4 py-2 rounded-xl text-xs font-cinzel tracking-wider uppercase bg-slateCard border border-spectral/25 text-silverMuted hover:text-electric hover:border-electric/50 transition-all">
-                            Desclasificados (4)
+                            Desclasificados (5)
                         </button>
                         <button type="button" data-filter="locked" class="filter-btn px-4 py-2 rounded-xl text-xs font-cinzel tracking-wider uppercase bg-slateCard border border-spectral/25 text-silverMuted hover:text-electric hover:border-electric/50 transition-all">
-                            Clasificados / Próximos (8)
+                            Clasificados / Próximos (7)
                         </button>
                     </div>
 
                     <div class="text-xs font-cinzel tracking-widest uppercase text-silverMuted">
-                        <span id="resultsCount">4 de 12 Expedientes Desclasificados</span>
+                        <span id="resultsCount">5 de 12 Expedientes Desclasificados</span>
                     </div>
                 </div>
             </div>
         </section>
 
         <!-- =====================================================================
-4. CUADRÍCULA DE EXPEDIENTES
+             4. CUADRÍCULA DE EXPEDIENTES
              ===================================================================== -->
         <section class="py-14 sm:py-16">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -288,7 +271,7 @@
     </main>
 
     <!-- =====================================================================
-5. FOOTER
+         5. FOOTER
          ===================================================================== -->
     <footer class="relative z-10 bg-abyss border-t border-spectral/15 py-12 sm:py-14">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -317,14 +300,23 @@
          JAVASCRIPT
          ===================================================================== -->
     <script>
-        // Capítulos Desclasificados (Capítulo 4 arriba, seguidos del 3, 2 y 1)
+        // Capítulos Desclasificados (Capítulo 5 arriba, seguidos del 4, 3, 2 y 1)
         const UNLOCKED_DOSSIERS = [
+            {
+                id: 'EXP-05',
+                chapter: 'CAPÍTULO 5',
+                releaseDate: '09 Dic 2026',
+                category: 'En el Desván, Phrogging y Crónica Negra',
+                title: 'En el Desván, Huéspedes en la Oscuridad y el Caso de Theodore Coneys',
+                summary: 'Criminología del phrogging, invasión del territorio doméstico, la dramatización de «Entre Tabiques» y el escalofriante caso real de Theodore Coneys en Denver (1941–1942).',
+                detailUrl: 'expediente-05.html'
+            },
             {
                 id: 'EXP-04',
                 chapter: 'CAPÍTULO 4',
                 releaseDate: '02 Dic 2026',
                 category: 'Zona Ciega, Atención y Crónica Negra',
-                title: 'Zona Ciega, Vigilancia en la Penumbra y la Sombra de BTK',
+                title: 'Zona Ciega: El Ángulo Muerto y la Sombra de BTK',
                 summary: 'Ceguera por desatención, visión en túnel, maniobras de señuelo y el expediente criminal de Dennis Rader (BTK) en Wichita, junto a sus espejos en la literatura y el cine.',
                 detailUrl: 'expediente-04.html'
             },
@@ -358,14 +350,13 @@
         ];
 
         const LOCKED_DOSSIERS = [
-            { id: 'EXP-05', chapter: 'CAPÍTULO 5', unlockDate: '09 Dic 2026' },
             { id: 'EXP-06', chapter: 'CAPÍTULO 6', unlockDate: '16 Dic 2026' },
-            { id: 'EXP-NAV', chapter: 'ESPECIAL NAVIDAD', unlockDate: '24 Dic 2026' },
+            { id: 'EXP-NAV', chapter: 'ESPECIAL NAVIDAD', unlockDate: '25 Dic 2026' },
             { id: 'EXP-07', chapter: 'CAPÍTULO 7', unlockDate: '13 Ene 2027' },
             { id: 'EXP-08', chapter: 'CAPÍTULO 8', unlockDate: '20 Ene 2027' },
             { id: 'EXP-09', chapter: 'CAPÍTULO 9 (I & II)', unlockDate: '27 Ene / 03 Feb 2027' },
             { id: 'EXP-10', chapter: 'CAPÍTULO 10', unlockDate: '10 Feb 2027' },
-            { id: 'EXP-SV', chapter: 'CAPÍTULO 11', unlockDate: '17 Feb 2027' }
+            { id: 'EXP-SV', chapter: 'ESPECIAL SAN VALENTÍN', unlockDate: '14 Feb 2027' }
         ];
 
         const dossiersGrid = document.getElementById('dossiersGrid');
@@ -467,13 +458,13 @@
             if (currentFilter === 'all') {
                 html += UNLOCKED_DOSSIERS.map(buildUnlockedCardHTML).join('');
                 html += LOCKED_DOSSIERS.map(buildLockedCardHTML).join('');
-                resultsCount.textContent = '4 de 12 Expedientes Desclasificados';
+                resultsCount.textContent = '5 de 12 Expedientes Desclasificados';
             } else if (currentFilter === 'unlocked') {
                 html += UNLOCKED_DOSSIERS.map(buildUnlockedCardHTML).join('');
-                resultsCount.textContent = 'Mostrando 4 expedientes desclasificados';
+                resultsCount.textContent = 'Mostrando 5 expedientes desclasificados';
             } else if (currentFilter === 'locked') {
                 html += LOCKED_DOSSIERS.map(buildLockedCardHTML).join('');
-                resultsCount.textContent = 'Mostrando 8 expedientes clasificados pendientes de emisión';
+                resultsCount.textContent = 'Mostrando 7 expedientes clasificados pendientes de emisión';
             }
             dossiersGrid.innerHTML = html;
         }
@@ -486,7 +477,7 @@
                     b.classList.add('bg-slateCard', 'border', 'border-spectral/25', 'text-silverMuted');
                 });
                 btn.classList.add('active', 'bg-gradient-to-r', 'from-spectral', 'to-electric', 'text-abyss', 'font-bold', 'shadow-spectral');
-                btn.classList.remove('bg-slateCard', 'border', 'border-spectral/25', 'text-silverMuted');
+                b.classList.remove('bg-slateCard', 'border', 'border-spectral/25', 'text-silverMuted');
                 renderDossiersGrid();
             });
         });
