@@ -5,17 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>El Archivo de Expedientes | El Peregrino de la Medianoche</title>
     <meta name="description" content="Archivo clasificado de casos reales, síndromes neurobiológicos, crónica negra y espejos literarios de El Peregrino de la Medianoche.">
-    <!-- Favicon -->
-    <link rel="icon" type="image/jpeg" href="logo.jpg">
-    <link rel="shortcut icon" type="image/jpeg" href="logo.jpg">
-    <link rel="apple-touch-icon" href="logo.jpg">
-    <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-5P2M2RR4');</script>
-    <!-- End Google Tag Manager -->
     
     <!-- Google Fonts: Cinzel, Playfair Display e Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -213,7 +202,7 @@
                 </h1>
 
                 <p class="font-playfair italic text-sm sm:text-xl text-silverMuted max-w-3xl mx-auto leading-relaxed mb-8 px-2">
-                    «Cada miércoles a medianoche se rompe un nuevo sello. Los expedientes de los Capítulos 1 a 5 ya han salido de las sombras; el resto permanece bajo custodia.»
+                    «Cada miércoles a medianoche se rompe un nuevo sello. Los expedientes de los Capítulos 1 a 6 ya han salido de las sombras; el resto permanece bajo custodia.»
                 </p>
 
                 <div class="max-w-md mx-auto h-6 opacity-80" aria-hidden="true">
@@ -225,11 +214,11 @@
 
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl mx-auto mt-8 text-left">
                     <div class="rounded-xl bg-midnight/90 border border-electric/40 p-3.5 shadow-spectral">
-                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-electric">5 de 12</span>
+                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-electric">6 de 12</span>
                         <span class="text-[11px] text-bone uppercase tracking-wider">Desclasificados</span>
                     </div>
                     <div class="rounded-xl bg-midnight/85 border border-spectral/20 p-3.5">
-                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-silverMuted">7</span>
+                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-silverMuted">6</span>
                         <span class="text-[11px] text-silverMuted uppercase tracking-wider">Sellados / Próximos</span>
                     </div>
                     <div class="rounded-xl bg-midnight/85 border border-spectral/20 p-3.5">
@@ -237,7 +226,7 @@
                         <span class="text-[11px] text-silverMuted uppercase tracking-wider">Serafín</span>
                     </div>
                     <div class="rounded-xl bg-midnight/85 border border-spectral/20 p-3.5">
-                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-spectral">16 DIC 2026</span>
+                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-spectral">23 DIC 2026</span>
                         <span class="text-[11px] text-silverMuted uppercase tracking-wider">Próxima Apertura</span>
                     </div>
                 </div>
@@ -255,15 +244,15 @@
                             Todos (12)
                         </button>
                         <button type="button" data-filter="unlocked" class="filter-btn px-4 py-2 rounded-xl text-xs font-cinzel tracking-wider uppercase bg-slateCard border border-spectral/25 text-silverMuted hover:text-electric hover:border-electric/50 transition-all">
-                            Desclasificados (5)
+                            Desclasificados (6)
                         </button>
                         <button type="button" data-filter="locked" class="filter-btn px-4 py-2 rounded-xl text-xs font-cinzel tracking-wider uppercase bg-slateCard border border-spectral/25 text-silverMuted hover:text-electric hover:border-electric/50 transition-all">
-                            Clasificados / Próximos (7)
+                            Clasificados / Próximos (6)
                         </button>
                     </div>
 
                     <div class="text-xs font-cinzel tracking-widest uppercase text-silverMuted">
-                        <span id="resultsCount">5 de 12 Expedientes Desclasificados</span>
+                        <span id="resultsCount">6 de 12 Expedientes Desclasificados</span>
                     </div>
                 </div>
             </div>
@@ -294,8 +283,8 @@
                 <a href="index.html" class="hover:text-electric transition-colors">Inicio</a>
                 <a href="episodios.html" class="hover:text-electric transition-colors">Episodios</a>
                 <a href="expedientes.html" class="text-electric">Expedientes</a>
-                <a href="voces.html" class="hover:text-electric transition-colors">Voces</a>
-                <a href="contacto.html" class="hover:text-electric transition-colors">Contacto</a>
+                <a href="voces.html" class="hover:text-spectral transition-colors">Voces</a>
+                <a href="contacto.html" class="hover:text-spectral transition-colors">Contacto</a>
                 <span class="text-spectral/30 hidden sm:inline">|</span>
                 <a href="https://go.ivoox.com/sq/3253800" target="_blank" rel="noopener noreferrer" class="hover:text-electric transition-colors">iVoox ↗</a>
                 <a href="https://open.spotify.com/show/0glqiLXPCzLO9HqSoz14Kx?si=0c21705f3d594815" target="_blank" rel="noopener noreferrer" class="hover:text-electric transition-colors">Spotify ↗</a>
@@ -311,8 +300,16 @@
          JAVASCRIPT
          ===================================================================== -->
     <script>
-        // Capítulos Desclasificados (Capítulo 5 arriba, seguidos del 4, 3, 2 y 1)
         const UNLOCKED_DOSSIERS = [
+            {
+                id: 'EXP-06',
+                chapter: 'CAPÍTULO 6',
+                releaseDate: '16 Dic 2026',
+                category: 'Neuropsiquiatría de la Identidad y Óptica Perceptiva',
+                title: 'El Doble, Fracturas de la Identidad y el Caso de Madame M.',
+                summary: 'Síndrome de Capgras, autoscopia especular, el efecto Troxler, la dramatización de «El Reflejo Ajeno» y el caso clínico fundacional de Madame M. en París (1923).',
+                detailUrl: 'expediente-06.html'
+            },
             {
                 id: 'EXP-05',
                 chapter: 'CAPÍTULO 5',
@@ -361,13 +358,12 @@
         ];
 
         const LOCKED_DOSSIERS = [
-            { id: 'EXP-06', chapter: 'CAPÍTULO 6', unlockDate: '16 Dic 2026' },
+            { id: 'EXP-07', chapter: 'CAPÍTULO 7', unlockDate: '23 Dic 2026' },
             { id: 'EXP-NAV', chapter: 'ESPECIAL NAVIDAD', unlockDate: '25 Dic 2026' },
-            { id: 'EXP-07', chapter: 'CAPÍTULO 7', unlockDate: '13 Ene 2027' },
             { id: 'EXP-08', chapter: 'CAPÍTULO 8', unlockDate: '20 Ene 2027' },
             { id: 'EXP-09', chapter: 'CAPÍTULO 9 (I & II)', unlockDate: '27 Ene / 03 Feb 2027' },
             { id: 'EXP-10', chapter: 'CAPÍTULO 10', unlockDate: '10 Feb 2027' },
-            { id: 'EXP-SV', chapter: 'CAPÍTULO 11', unlockDate: '17 Feb 2027' }
+            { id: 'EXP-SV', chapter: 'ESPECIAL SAN VALENTÍN', unlockDate: '14 Feb 2027' }
         ];
 
         const dossiersGrid = document.getElementById('dossiersGrid');
@@ -469,13 +465,13 @@
             if (currentFilter === 'all') {
                 html += UNLOCKED_DOSSIERS.map(buildUnlockedCardHTML).join('');
                 html += LOCKED_DOSSIERS.map(buildLockedCardHTML).join('');
-                resultsCount.textContent = '5 de 12 Expedientes Desclasificados';
+                resultsCount.textContent = '6 de 12 Expedientes Desclasificados';
             } else if (currentFilter === 'unlocked') {
                 html += UNLOCKED_DOSSIERS.map(buildUnlockedCardHTML).join('');
-                resultsCount.textContent = 'Mostrando 5 expedientes desclasificados';
+                resultsCount.textContent = 'Mostrando 6 expedientes desclasificados';
             } else if (currentFilter === 'locked') {
                 html += LOCKED_DOSSIERS.map(buildLockedCardHTML).join('');
-                resultsCount.textContent = 'Mostrando 7 expedientes clasificados pendientes de emisión';
+                resultsCount.textContent = 'Mostrando 6 expedientes clasificados pendientes de emisión';
             }
             dossiersGrid.innerHTML = html;
         }
@@ -488,7 +484,7 @@
                     b.classList.add('bg-slateCard', 'border', 'border-spectral/25', 'text-silverMuted');
                 });
                 btn.classList.add('active', 'bg-gradient-to-r', 'from-spectral', 'to-electric', 'text-abyss', 'font-bold', 'shadow-spectral');
-                b.classList.remove('bg-slateCard', 'border', 'border-spectral/25', 'text-silverMuted');
+                btn.classList.remove('bg-slateCard', 'border', 'border-spectral/25', 'text-silverMuted');
                 renderDossiersGrid();
             });
         });
