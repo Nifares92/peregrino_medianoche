@@ -197,13 +197,13 @@
                 </h1>
 
                 <p class="font-playfair italic text-sm sm:text-xl text-silverMuted max-w-3xl mx-auto leading-relaxed mb-8 px-2">
-                    «Trece noches de viaje hacia los rincones más oscuros de la mente humana. Los seis primeros capítulos ya resuenan en la oscuridad; los siete restantes aguardan su hora.»
+                    «Noches de viaje hacia los rincones más oscuros de la mente humana. Los seis primeros capítulos ya resuenan en la oscuridad; los próximos estrenos aguardan su hora.»
                 </p>
 
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl mx-auto mt-8 text-left">
                     <div class="rounded-xl bg-midnight/90 border border-electric/40 p-3.5 shadow-spectral">
-                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-electric">6 de 13</span>
-                        <span class="text-[11px] text-bone uppercase tracking-wider">Publicados</span>
+                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-electric">6 Publicados</span>
+                        <span class="text-[11px] text-bone uppercase tracking-wider">En Emisión</span>
                     </div>
                     <div class="rounded-xl bg-midnight/85 border border-spectral/20 p-3.5">
                         <span class="block font-cinzel text-lg sm:text-xl font-bold text-silverMuted">7</span>
@@ -214,8 +214,8 @@
                         <span class="text-[11px] text-silverMuted uppercase tracking-wider">Cita Semanal</span>
                     </div>
                     <div class="rounded-xl bg-midnight/85 border border-spectral/20 p-3.5">
-                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-spectral">23 DIC 2026</span>
-                        <span class="text-[11px] text-silverMuted uppercase tracking-wider">Capítulo 7</span>
+                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-spectral">24 DIC 2026</span>
+                        <span class="text-[11px] text-silverMuted uppercase tracking-wider">Especial Navidad</span>
                     </div>
                 </div>
             </div>
@@ -240,7 +240,7 @@
                     </div>
 
                     <div class="text-xs font-cinzel tracking-widest uppercase text-silverMuted">
-                        <span id="resultsCount">6 de 13 Episodios Publicados</span>
+                        <span id="resultsCount">6 Publicados · 7 Próximos Estrenos</span>
                     </div>
                 </div>
             </div>
@@ -385,13 +385,13 @@
                 spotifyUrl: 'https://open.spotify.com/episode/2bLen2Bs4HDA4EXHKiX4lk?si=1lAUI6OGQK-5N3ekAhXwow',
                 expUrl: 'expediente-01.html'
             },
-            { code: 'EP-07', label: 'CAPÍTULO 7', releaseDate: '23 Dic 2026' },
-            { code: 'ESP-NAV', label: 'ESPECIAL DE NAVIDAD', releaseDate: '25 Dic 2026' },
-            { code: 'EP-08', label: 'CAPÍTULO 8', releaseDate: '20 Ene 2027' },
-            { code: 'EP-09A', label: 'CAPÍTULO 9 (1ª PARTE)', releaseDate: '27 Ene 2027' },
-            { code: 'EP-09B', label: 'CAPÍTULO 9 (2ª PARTE)', releaseDate: '03 Feb 2027' },
-            { code: 'EP-10', label: 'CAPÍTULO 10', releaseDate: '10 Feb 2027' },
-            { code: 'ESP-SV', label: 'ESPECIAL SAN VALENTÍN', releaseDate: '14 Feb 2027' }
+            { code: 'ESP-NAV', label: 'ESPECIAL NAVIDAD', releaseDate: 'Jue, 24 Dic 2026 · 33 min' },
+            { code: 'EP-07', label: 'CAPÍTULO 7', releaseDate: 'Mié, 13 Ene 2027' },
+            { code: 'EP-08', label: 'CAPÍTULO 8', releaseDate: 'Mié, 20 Ene 2027' },
+            { code: 'EP-09A', label: 'CAPÍTULO 9 · PRIMERA PARTE', releaseDate: 'Mié, 27 Ene 2027' },
+            { code: 'EP-09B', label: 'CAPÍTULO 9 · SEGUNDA PARTE', releaseDate: 'Mié, 3 Feb 2027' },
+            { code: 'EP-10', label: 'CAPÍTULO 10', releaseDate: 'Mié, 10 Feb 2027' },
+            { code: 'EP-11', label: 'CAPÍTULO 11', releaseDate: 'Mié, 17 Feb 2027' }
         ];
 
         const publishedHeroContainer = document.getElementById('publishedHeroContainer');
@@ -550,7 +550,7 @@
                 upcomingDivider.classList.remove('hidden');
                 upcomingGrid.innerHTML = EPISODES_GRID.map(buildGridItemHTML).join('');
                 upcomingGrid.classList.remove('hidden');
-                resultsCount.textContent = '6 de 13 Episodios Publicados';
+                resultsCount.textContent = '6 Publicados · 7 Próximos Estrenos';
             } else if (currentFilter === 'published') {
                 publishedHeroContainer.innerHTML = buildChapter6HeroHTML();
                 publishedHeroContainer.classList.remove('hidden');
