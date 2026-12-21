@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expediente EXP-11: El Expreso de Medianoche, los Evaporados y el Caso de Hannah Upp | El Peregrino de la Medianoche</title>
+    <meta name="description" content="Expediente final de la temporada: el viaje en el Expreso de Medianoche, los evaporados o jōhatsu, la fuga disociativa y el caso real de Hannah Upp.">
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="logo.jpg">
+    <link rel="shortcut icon" type="image/jpeg" href="logo.jpg">
+    <link rel="apple-touch-icon" href="logo.jpg">
+    <!-- Google Fonts: Cinzel, Playfair Display e Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        abyss: '#030508',
+                        midnight: '#091320',
+                        slateCard: '#0e1929',
+                        spectral: '#38bdf8',
+                        electric: '#67e8f9',
+                        bone: '#e2e8f0',
+                        silverMuted: '#94a3b8'
+                    },
+                    fontFamily: {
+                        cinzel: ['Cinzel', 'serif'],
+                        playfair: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'spectral': '0 0 28px -6px rgba(56, 189, 248, 0.28)',
+                        'spectral-strong': '0 0 38px rgba(103, 232, 249, 0.38)',
+                        'card-dark': '0 22px 45px -15px rgba(0, 0, 0, 0.92)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #030508;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #030508;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #16253b;
+            border-radius: 4px;
+            border: 1px solid rgba(56, 189, 248, 0.25);
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #38bdf8;
+        }
+
+        .silver-metallic {
+            background: linear-gradient(180deg, #ffffff 0%, #dbeafe 48%, #7dd3fc 82%, #475569 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.95));
+        }
+
+        @keyframes fogDrift {
+            0% { transform: translate3d(-4%, 0, 0) scale(1); opacity: 0.22; }
+            50% { transform: translate3d(4%, -2%, 0) scale(1.06); opacity: 0.38; }
+            100% { transform: translate3d(-4%, 0, 0) scale(1); opacity: 0.22; }
+        }
+        .fog-layer {
+            animation: fogDrift 24s ease-in-out infinite;
+            background: radial-gradient(ellipse at 50% 25%, rgba(56, 189, 248, 0.11) 0%, rgba(9, 19, 32, 0) 70%);
+        }
+
+        .forensic-stamp {
+            border: 1px solid rgba(56, 189, 248, 0.32);
+            background: repeating-linear-gradient(
+                -45deg,
+                rgba(56, 189, 248, 0.05),
+                rgba(56, 189, 248, 0.05) 4px,
+                transparent 4px,
+                transparent 8px
+            );
+        }
+
+        /* Estilo tipográfico de blog forense adaptado a móviles */
+        .blog-content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+            font-size: 1rem;
+            color: #cbd5e1;
+        }
+        @media (min-width: 640px) {
+            .blog-content p {
+                font-size: 1.05rem;
+            }
+        }
+        .blog-content h2 {
+            font-family: 'Cinzel', serif;
+            color: #f8fafc;
+            font-weight: 700;
+            font-size: 1.35rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid rgba(56, 189, 248, 0.25);
+            padding-bottom: 0.4rem;
+        }
+        @media (min-width: 640px) {
+            .blog-content h2 {
+                font-size: 1.75rem;
+                margin-top: 3rem;
+                margin-bottom: 1.25rem;
+            }
+        }
+        .blog-content h3 {
+            font-family: 'Cinzel', serif;
+            color: #67e8f9;
+            font-weight: 600;
+            font-size: 1.15rem;
+            margin-top: 2rem;
+            margin-bottom: 0.6rem;
+        }
+        @media (min-width: 640px) {
+            .blog-content h3 {
+                font-size: 1.3rem;
+                margin-top: 2.25rem;
+            }
+        }
+        .blog-content blockquote {
+            border-left: 3px solid #38bdf8;
+            padding-left: 1rem;
+            margin: 1.75rem 0;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            color: #e2e8f0;
+            background: rgba(14, 25, 41, 0.6);
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+            padding-right: 1rem;
+            border-radius: 0 0.75rem 0.75rem 0;
+        }
+        @media (min-width: 640px) {
+            .blog-content blockquote {
+                padding-left: 1.25rem;
+                padding-top: 1.25rem;
+                padding-bottom: 1.25rem;
+            }
+        }
+        .blog-content ul {
+            list-style-type: disc;
+            padding-left: 1.25rem;
+            margin-bottom: 1.5rem;
+            color: #cbd5e1;
+        }
+        .blog-content li {
+            margin-bottom: 0.75rem;
+            line-height: 1.7;
+        }
+        .biblio-list li {
+            margin-bottom: 0.85rem;
+            padding-left: 1.2rem;
+            text-indent: -1.2rem;
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+        @media (min-width: 640px) {
+            .biblio-list li {
+                padding-left: 1.5rem;
+                text-indent: -1.5rem;
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-spectral/30 selection:text-electric">
+
+    <!-- Lienzo atmosférico -->
+    <canvas id="atmosphereCanvas" class="fixed inset-0 pointer-events-none z-0 opacity-65"></canvas>
+
+    <!-- =====================================================================
+         1. BARRA DE NAVEGACIÓN SUPERIOR (Responsiva)
+         ===================================================================== -->
+    <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-abyss/90 backdrop-blur-md border-b border-spectral/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="relative w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-midnight border border-spectral/40 overflow-hidden flex items-center justify-center shadow-spectral group-hover:border-electric transition-colors shrink-0">
+                        <img src="logo.jpg" alt="Logo El Peregrino de la Medianoche" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-cinzel font-bold text-xs sm:text-base tracking-[0.14em] sm:tracking-[0.16em] text-bone group-hover:text-white transition-colors">
+                            EL PEREGRINO
+                        </span>
+                        <span class="font-cinzel text-[9px] sm:text-xs tracking-[0.2em] sm:tracking-[0.26em] text-spectral uppercase">
+                            DE LA MEDIANOCHE
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Navegación Escritorio -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-silverMuted" aria-label="Navegación principal">
+                    <a href="index.html" class="hover:text-spectral transition-colors">Inicio</a>
+                    <a href="episodios.html" class="hover:text-spectral transition-colors">Episodios</a>
+                    <a href="expedientes.html" aria-current="page" class="text-electric font-semibold relative py-1 after:content-[''] after:absolute after:bottom-0 after:inset-x-0 after:h-0.5 after:bg-electric after:rounded-full">Expedientes</a>
+                    <a href="voces.html" class="hover:text-spectral transition-colors">Voces</a>
+                    <a href="contacto.html" class="hover:text-spectral transition-colors">Nocturnos</a>
+                </nav>
+
+                <!-- Botones y Menú Hamburguesa Móvil -->
+                <div class="flex items-center gap-3">
+                    <a href="expedientes.html" class="hidden sm:inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-slateCard/90 border border-spectral/30 text-silverMuted hover:text-electric hover:border-electric/60 text-xs font-cinzel tracking-wider uppercase transition-all">
+                        <span>← Volver</span>
+                    </a>
+                    <button id="mobileMenuBtn" type="button" aria-expanded="false" aria-label="Abrir menú de navegación" class="lg:hidden p-2.5 rounded-xl bg-slateCard border border-spectral/25 text-bone hover:text-electric focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Panel Desplegable Móvil -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-midnight/95 backdrop-blur-lg border-b border-spectral/20 px-4 pt-3 pb-6 space-y-2.5 shadow-2xl">
+            <a href="index.html" class="block py-2.5 px-3 rounded-lg text-sm text-bone hover:bg-slateCard hover:text-electric transition-colors">Inicio</a>
+            <a href="episodios.html" class="block py-2.5 px-3 rounded-lg text-sm text-bone hover:bg-slateCard hover:text-electric transition-colors">Episodios</a>
+            <a href="expedientes.html" aria-current="page" class="block py-2.5 px-3 rounded-lg bg-spectral/10 text-electric font-medium text-sm">Expedientes</a>
+            <a href="voces.html" class="block py-2.5 px-3 rounded-lg text-sm text-bone hover:bg-slateCard hover:text-electric transition-colors">Voces</a>
+            <a href="contacto.html" class="block py-2.5 px-3 rounded-lg text-sm text-bone hover:bg-slateCard hover:text-electric transition-colors">Nocturnos</a>
+            <div class="pt-2 border-t border-spectral/20">
+                <a href="expedientes.html" class="block py-2 px-3 text-xs font-cinzel tracking-wider text-spectral uppercase">← Volver al Archivo de Expedientes</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         2. CABECERA DEL ARTÍCULO (EXPEDIENTE 11)
+         ===================================================================== -->
+    <main class="relative z-10 pt-28 sm:pt-36 pb-20 px-4 sm:px-6 lg:px-8">
+        <article class="max-w-4xl mx-auto">
+            
+            <div class="text-center mb-8 sm:mb-12">
+                <div class="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 rounded-full forensic-stamp text-electric text-[10px] sm:text-xs font-cinzel tracking-[0.2em] sm:tracking-[0.24em] uppercase mb-5 shadow-spectral text-center">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
+                    <span>EXP-11 // CAPÍTULO 11 · FINAL DE TEMPORADA · DESCLASIFICADO</span>
+                </div>
+
+                <h1 class="font-cinzel font-extrabold text-2xl sm:text-4xl md:text-5xl tracking-[0.04em] sm:tracking-[0.06em] leading-tight silver-metallic mb-5">
+                    El Expreso de Medianoche, los Evaporados y el Caso de Hannah Upp
+                </h1>
+
+                <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-4 text-[11px] sm:text-xs font-mono text-silverMuted">
+                    <span>Investigación: Serafín</span>
+                    <span class="hidden sm:inline">•</span>
+                    <span>Lectura: 12 min</span>
+                    <span class="hidden sm:inline">•</span>
+                    <span>Evaporados, Fuga Disociativa y Final de Temporada</span>
+                </div>
+            </div>
+
+            <!-- Reproductor rápido adaptado -->
+            <div class="rounded-2xl bg-midnight/90 border border-spectral/30 p-4 sm:p-5 mb-10 sm:mb-12 shadow-card-dark flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="flex items-center gap-3 w-full sm:w-auto">
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-spectral/10 border border-spectral/30 flex items-center justify-center text-electric shrink-0">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-cinzel text-xs sm:text-sm font-bold text-bone">Emisión Sonora del Capítulo 11 · Final de Temporada</h4>
+                        <p class="text-[11px] sm:text-xs text-silverMuted">Escucha el viaje en el Expreso de Medianoche, con la explicación de los evaporados y el caso real de Hannah Upp. Duración por confirmar.</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2 w-full sm:w-auto">
+                    <a href="https://go.ivoox.com/sq/3253800" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-initial px-4 py-2.5 rounded-xl bg-spectral text-abyss font-cinzel font-bold text-xs uppercase tracking-wider text-center hover:bg-electric transition-all shadow-spectral">
+                        iVoox ↗
+                    </a>
+                    <a href="https://open.spotify.com/show/0glqiLXPCzLO9HqSoz14Kx?si=0c21705f3d594815" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-initial px-4 py-2.5 rounded-xl bg-slateCard border border-electric/40 text-electric font-cinzel font-semibold text-xs uppercase tracking-wider text-center hover:bg-electric/15 transition-all">
+                        Spotify ↗
+                    </a>
+                </div>
+            </div>
+
+            <!-- CUERPO DEL EXPEDIENTE -->
+            <div class="blog-content space-y-6 sm:space-y-8">
+
+                <h2>1. Introducción: Subir al Último Tren</h2>
+                <p>
+                    Hay deseos que solo se formulan una vez, y casi nunca en voz alta. Se piensan al borde de una cama, con la casa en silencio y el teléfono apagado, mirando una puerta cerrada o una maleta a medio hacer, y no son deseos de morir, sino deseos peores precisamente porque son más sencillos: ojalá mañana nadie supiera quién soy. Ojalá pudiera salir de esta vida como se sale de una habitación, sin hacer ruido, sin dejar la luz encendida.
+                </p>
+                <p>
+                    Este expediente acompaña al capítulo 11, final de la primera temporada, y está pensado para leerse después de escucharlo. Esta noche el Peregrino no se sienta frente a una carpeta: esta noche el tren decide las paradas y el nocturno viaja dentro de la escena, a su lado, procurando no bajar donde no debe. Lo que sigue ordena el viaje, la explicación y los casos reales que lo sostienen, sin cerrar lo que el capítulo deja deliberadamente abierto.
+                </p>
+
+                <h2>2. El Relato: El Expreso de Medianoche</h2>
+                <p>
+                    El convoy no tiene número de línea y solo circula cuando una temporada termina y la madrugada alcanza su punto más hondo. En el último vagón viajan personas de abrigo oscuro, manos quietas sobre las rodillas y una maleta pequeña a los pies; ninguna lleva libro, ninguna mira el teléfono, ninguna parpadea. En el coche restaurante, una carpeta guarda cientos de billetes perforados en los que el espacio del nombre está en blanco y el destino dice, en tinta negra, «a ninguna parte».
+                </p>
+                <p>
+                    El viaje avanza hacia la cabina, hacia quien mantiene la velocidad constante para que nadie pueda saltar en marcha antes de tiempo, y hacia un libro de guardia fechado en noviembre de 1928, firmado por un jefe de estación llamado Arthur Pendelton, que anotó durante semanas el paso de un tren sin luces a las dos y diez de la madrugada. Pendelton y su apeadero son ficción del relato, no un caso real, y este expediente no reproduce el desenlace del trayecto: quien quiera saber dónde se baja, tendrá que hacer el viaje entero.
+                </p>
+                <p>
+                    Quedan registradas, sin forzarlas, las referencias que la temporada ha ido dejando sobre la mesa y que el final recoge al pasar: un recorte guardado con los demás, una maleta en consigna con la misma hora escrita al dorso, una editorial donde se corrigen galeradas en tinta azul y un manuscrito sin remitente que nadie ha abierto todavía. Son semillas, no respuestas, y así deben quedarse hasta que otra temporada las reclame.
+                </p>
+
+                <h2>3. La Explicación: Qué Significa Evaporarse</h2>
+                <h3>3.1. Los jōhatsu: desaparecer por decisión</h3>
+                <p>
+                    En Japón existe una palabra exacta para las personas que viajan en vagones como este: <em>jōhatsu</em>, literalmente «evaporación». Designa a quienes abandonan voluntariamente su vida establecida —trabajo, familia, deudas, nombre— sin dejar rastro. El término se usa desde los años sesenta y resurgió en los noventa, cuando el estancamiento económico y el endeudamiento empujaron a muchos asalariados a borrarse del mapa. Existen incluso empresas, las <em>yonige-ya</em> o «tiendas de mudanzas nocturnas», que ayudan a vaciar un piso, cancelar contratos y desaparecer en cuestión de horas, por precios que la prensa ha situado entre 50.000 y 300.000 yenes según el caso.
+                </p>
+                <p>
+                    Conviene, eso sí, no exagerar la cifra. En Japón se registran cada año unas 80.000 denuncias de desaparición, pero la inmensa mayoría se resuelve: alrededor de la mitad el mismo día y cerca del 85 % en una semana, con la enfermedad como causa principal, seguida de las circunstancias familiares y laborales. Los evaporados voluntarios son solo una parte pequeña de ese total, y su número real es desconocido, porque quien se evapora bien no deja estadística. El fenómeno es real; el mito de los cien mil desaparecidos anuales, en cambio, mezcla denuncias con evaporaciones.
+                </p>
+                <h3>3.2. La fuga disociativa: desaparecer sin decidirlo</h3>
+                <p>
+                    Frente al que se evapora por decisión está el que se evapora sin haberlo elegido. La fuga disociativa es una condición psiquiátrica rara en la que una persona pierde de forma reversible la memoria de su identidad, a menudo con viajes o vagabundeos inesperados, y puede funcionar en apariencia con normalidad mientras su biografía le es inaccesible. No hay golpe ni intoxicación que lo explique: la mente, sometida a una presión interna insoportable, parece pulsar un interruptor de emergencia y borrar el nombre para sobrevivir. Al recuperar la identidad pueden aparecer depresión, vergüenza o ira por lo ocurrido, y del episodio suele quedar un hueco.
+                </p>
+                <h3>3.3. El tercer hombre: la presencia que acompaña</h3>
+                <p>
+                    El capítulo pone también sobre la mesa el fenómeno del tercer hombre: la sensación, descrita por exploradores polares, navegantes solitarios y montañeros, de que una presencia invisible acompaña, aconseja y guía en condiciones de aislamiento, monotonía, frío, agotamiento, privación de sueño y miedo. Ernest Shackleton contó que durante la travesía de Georgia del Sur en 1916 eran tres y, sin embargo, a menudo le parecía que eran cuatro. La neurociencia lo relaciona con los sistemas cerebrales que construyen el sentido del propio cuerpo y de la propia mente: bajo estrés extremo, el cerebro puede proyectar una parte de sí mismo como si fuera otro que camina al lado. No es, en principio, un síntoma de enfermedad mental, sino una respuesta de supervivencia; lo inquietante del final de temporada es quién ocupa ese lugar cuando el que camina solo es el Peregrino.
+                </p>
+
+                <h2>4. Casos Reales: Los que se Evaporaron</h2>
+                <h3>4.1. Hannah Upp, la mujer que desapareció tres veces</h3>
+                <p>
+                    Hannah Upp tenía veintitrés años y acababa de empezar a trabajar como profesora en Harlem cuando, el 28 de agosto de 2008, salió a correr por su barrio de Nueva York dejando en casa llaves, cartera e identificación, y no volvió. La buscaron durante casi tres semanas. El 16 de septiembre, la tripulación de un ferry de Staten Island la encontró flotando boca abajo en las aguas del puerto de Nueva York; fue rescatada con vida y tratada de deshidratación e hipotermia. No recordaba quién era ni qué había hecho en esos días, aunque las cámaras la habían captado duchándose en su gimnasio y consultando su correo en una tienda, conversando con normalidad. Las pruebas no hallaron causa neurológica y recibió el diagnóstico de fuga disociativa.
+                </p>
+                <p>
+                    Volvió a ocurrir en septiembre de 2013, ya como ayudante de maestra en Maryland: desapareció de su trabajo, su cartera y su teléfono aparecieron en un sendero, y dos días después llamó a su madre desde un arroyo en la zona de Wheaton-Glenmont, junto a un carrito de la compra. Y ocurrió una tercera vez el 14 de septiembre de 2017, en Saint Thomas, en las Islas Vírgenes, adonde se había mudado a enseñar: salió de casa hacia las ocho de la mañana, al parecer a nadar a Sapphire Beach, una semana después del huracán Irma y con María en camino; su coche apareció junto a la playa con la cartera, el teléfono y el pasaporte intactos. No ha vuelto a ser vista. Un esqueleto adulto apareció en 2018 en una isla deshabitada cercana, demasiado deteriorado para identificarlo, y su destino sigue sin conocerse. El expediente lo deja así, porque así está: ni el mar ni la medicina han cerrado este caso.
+                </p>
+                <h3>4.2. Los evaporados de Japón y las mudanzas nocturnas</h3>
+                <p>
+                    El caso colectivo que sostiene el capítulo es el de los <em>jōhatsu</em>. Detrás de la palabra hay historias documentadas de deuda, vergüenza, matrimonios rotos, acosadores y trabajos insoportables, y una industria discreta que vende la desaparición como un servicio: vaciar el piso de madrugada, cortar los contratos, cambiar de ciudad y empezar de cero en barrios donde nadie hace preguntas. La ley japonesa de protección de datos personales impide además que la policía revele a la familia el paradero de un adulto localizado que no quiere ser encontrado, lo que convierte muchas evaporaciones en definitivas aunque la persona siga viva. El fotolibro <em>The Vanished</em>, de la periodista Léna Mauger y el fotógrafo Stéphane Remael, y el documental <em>Johatsu</em> (2024), de Andreas Hartmann y Arata Mori, han puesto rostro —casi siempre de espaldas— a ese mundo.
+                </p>
+                <h3>4.3. Shackleton y el cuarto hombre</h3>
+                <p>
+                    El tercer caso no es una desaparición, sino su reverso: una presencia que aparece cuando todos los demás han desaparecido. Durante la travesía de Georgia del Sur en 1916, tras perder el <em>Endurance</em>, Shackleton y sus dos compañeros sintieron de forma independiente que un cuarto hombre caminaba con ellos. El periodista John Geiger reunió decenas de testimonios semejantes en <em>The Third Man Factor</em> (2009) —montañeros, navegantes solitarios, supervivientes— y el psicólogo Peter Suedfeld ya había descrito en los años ochenta esa «presencia sentida» en ambientes extremos. Nadie ha demostrado que el cuarto hombre exista fuera de la cabeza de quien lo siente; tampoco nadie ha explicado del todo por qué, tantas veces, su consejo era el correcto.
+                </p>
+                <h3>4.4. Qué tienen en común estos expedientes</h3>
+                <p>
+                    Los tres casos dibujan el mismo arco desde orillas opuestas. El <em>jōhatsu</em> decide borrarse y paga por ello; Hannah Upp se borró sin decidirlo y su mente le devolvió el nombre dos veces, hasta que una tercera no consta que lo hiciera; el tercer hombre aparece precisamente cuando el nombre ya no basta para seguir caminando solo. Entre la decisión, la enfermedad y la presencia, el capítulo pregunta lo mismo que preguntan los billetes en blanco del coche restaurante: qué queda de una persona cuando se retiran, una a una, todas las manos que la sujetaban a su nombre.
+                </p>
+
+                <h2>5. Cierre del Expediente: El Apeadero del Silencio</h2>
+                <p>
+                    Toda temporada del Peregrino termina en un andén donde los expedientes se cierran por un tiempo y las sombras descansan. Este se cierra con el tren alejándose entre la niebla, llevando consigo a quienes decidieron olvidar su nombre, y con una sola señal sonora que este expediente registra sin interpretarla: un único tic, lejano, al fondo del andén. Nunca un tac. Quien haya escuchado la temporada entera sabrá por qué importa la diferencia, y quien no, tiene trece entregas para averiguarlo antes de que el Expreso vuelva a detenerse frente a su ventana.
+                </p>
+                <p>
+                    Gracias por haber caminado en la penumbra hasta aquí, nocturnos. Todos los expedientes de este viaje siguen abiertos en peregrinomedianoche.es para quien se atreva a volver a abrirlos. Cuidad vuestra mente, y no deseéis nunca desaparecer en mitad de la noche.
+                </p>
+
+                                <!-- BIBLIOGRAFÍA -->
+                <div class="mt-14 pt-8 border-t border-spectral/30">
+                    <h3 class="font-cinzel text-lg sm:text-xl font-bold text-bone mb-6 uppercase tracking-wider">6. Bibliografía y Referencias</h3>
+                    <ul class="biblio-list font-mono space-y-3">
+                        <li>Mauger, L., &amp; Remael, S. (2016). <em>The Vanished: The «Evaporated People» of Japan in Stories and Photographs</em>: testimonios e imágenes de los <em>jōhatsu</em> y de las <em>yonige-ya</em>.</li>
+                        <li>Agencia Nacional de Policía de Japón, estadísticas anuales de personas desaparecidas: unas 80.000 denuncias al año, con cerca de la mitad resueltas el mismo día y alrededor del 85 % en una semana; la enfermedad es la causa principal registrada.</li>
+                        <li>Hartmann, A., &amp; Mori, A. (2024). <em>Johatsu</em> (documental): personas en proceso de evaporación y empresas de mudanzas nocturnas.</li>
+                        <li>American Psychiatric Association (2022). <em>Diagnostic and Statistical Manual of Mental Disorders</em> (5.ª ed., texto revisado, DSM-5-TR): amnesia disociativa con fuga disociativa.</li>
+                        <li>Crónicas del caso Hannah Upp (2008-2017): desaparición en Nueva York el 28 de agosto de 2008 y rescate en el puerto el 16 de septiembre; segundo episodio en Maryland en septiembre de 2013; última vez vista el 14 de septiembre de 2017 en Saint Thomas, Islas Vírgenes, con el coche y sus pertenencias junto a Sapphire Beach; sigue desaparecida.</li>
+                        <li>Geiger, J. (2009). <em>The Third Man Factor</em>: recopilación de testimonios de presencia sentida en exploradores, montañeros y navegantes solitarios.</li>
+                        <li>Suedfeld, P., &amp; Mocellin, J. S. P. (1987). The «sensed presence» in unusual environments. <em>Environment and Behavior</em>, 19(1), 33-52.</li>
+                        <li>Shackleton, E. (1919). <em>South</em>: relato de la travesía de Georgia del Sur en 1916 y de la sensación de ser cuatro y no tres.</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Navegación inferior adaptada -->
+            <div class="mt-14 pt-8 border-t border-spectral/20 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <a href="expedientes.html" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-slateCard border border-spectral/30 text-bone font-cinzel text-xs uppercase tracking-wider text-center hover:border-electric hover:text-electric transition-all">
+                    ← Volver al Archivo de Expedientes
+                </a>
+                <a href="expediente-10.html" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-gradient-to-r from-spectral to-electric text-abyss font-cinzel font-bold text-xs uppercase tracking-wider text-center hover:brightness-110 transition-all shadow-spectral">
+                    Ver Expediente Anterior (EXP-10) →
+                </a>
+            </div>
+
+        </article>
+    </main>
+
+    <!-- =====================================================================
+         3. FOOTER
+         ===================================================================== -->
+    <footer class="relative z-10 bg-abyss border-t border-spectral/15 py-12 sm:py-14">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="font-playfair italic text-base sm:text-xl text-bone/95 max-w-2xl mx-auto mb-8 leading-relaxed">
+                «Buenas noches, nocturnos... Y que tengáis dulces sueños, si es que os atrevéis a cerrar los ojos.»
+            </p>
+
+            <nav class="flex flex-wrap items-center justify-center gap-x-5 sm:gap-x-7 gap-y-3 text-xs font-cinzel tracking-widest uppercase text-silverMuted mb-8" aria-label="Enlaces del pie de página">
+                <a href="index.html" class="hover:text-electric transition-colors">Inicio</a>
+                <a href="episodios.html" class="hover:text-electric transition-colors">Episodios</a>
+                <a href="expedientes.html" class="text-electric">Expedientes</a>
+                <a href="voces.html" class="hover:text-electric transition-colors">Voces</a>
+                <a href="contacto.html" class="hover:text-electric transition-colors">Contacto</a>
+                <span class="text-spectral/30 hidden sm:inline">|</span>
+                <a href="https://go.ivoox.com/sq/3253800" target="_blank" rel="noopener noreferrer" class="hover:text-electric transition-colors">iVoox ↗</a>
+                <a href="https://open.spotify.com/show/0glqiLXPCzLO9HqSoz14Kx" target="_blank" rel="noopener noreferrer" class="hover:text-electric transition-colors">Spotify ↗</a>
+            </nav>
+
+            <p class="text-xs text-silverMuted/60">
+                © 2026–2027 El Peregrino de la Medianoche.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Script de atmósfera nocturna y menú móvil -->
+    <script>
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+
+        const atmoCanvas = document.getElementById('atmosphereCanvas');
+        const atmoCtx = atmoCanvas.getContext('2d');
+        let raindrops = [];
+        let motes = [];
+
+        function initAtmosphere() {
+            atmoCanvas.width = window.innerWidth;
+            atmoCanvas.height = window.innerHeight;
+
+            raindrops = Array.from({ length: 40 }, () => ({
+                x: Math.random() * atmoCanvas.width,
+                y: Math.random() * atmoCanvas.height,
+                len: Math.random() * 12 + 6,
+                speed: Math.random() * 3.5 + 3,
+                opacity: Math.random() * 0.15 + 0.04
+            }));
+
+            motes = Array.from({ length: 20 }, () => ({
+                x: Math.random() * atmoCanvas.width,
+                y: Math.random() * atmoCanvas.height,
+                r: Math.random() * 1.5 + 0.4,
+                vx: (Math.random() - 0.5) * 0.18,
+                vy: -Math.random() * 0.2 - 0.04,
+                alpha: Math.random() * 0.35 + 0.1
+            }));
+        }
+
+        function renderAtmosphere() {
+            atmoCtx.clearRect(0, 0, atmoCanvas.width, atmoCanvas.height);
+
+            atmoCtx.lineWidth = 1;
+            raindrops.forEach(drop => {
+                atmoCtx.beginPath();
+                atmoCtx.strokeStyle = `rgba(103, 232, 249, ${drop.opacity})`;
+                atmoCtx.moveTo(drop.x, drop.y);
+                atmoCtx.lineTo(drop.x - 1.2, drop.y + drop.len);
+                atmoCtx.stroke();
+
+                drop.y += drop.speed;
+                drop.x -= 0.5;
+                if (drop.y > atmoCanvas.height) {
+                    drop.y = -drop.len;
+                    drop.x = Math.random() * atmoCanvas.width;
+                }
+            });
+
+            motes.forEach(m => {
+                atmoCtx.beginPath();
+                atmoCtx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
+                atmoCtx.fillStyle = `rgba(56, 189, 248, ${m.alpha})`;
+                atmoCtx.fill();
+
+                m.x += m.vx;
+                m.y += m.vy;
+                if (m.y < 0) m.y = atmoCanvas.height;
+                if (m.x < 0) m.x = atmoCanvas.width;
+                if (m.x > atmoCanvas.width) m.x = 0;
+            });
+
+            requestAnimationFrame(renderAtmosphere);
+        }
+
+        window.addEventListener('resize', initAtmosphere);
+
+        window.onload = function() {
+            initAtmosphere();
+            renderAtmosphere();
+        };
+    </script>
+</body>
+</html>
