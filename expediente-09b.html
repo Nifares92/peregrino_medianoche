@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expediente EXP-09B: Culpa Heredada, Sombras del Pasado y Doce Sonrisas | El Peregrino de la Medianoche</title>
+    <meta name="description" content="Segunda parte del expediente del Capítulo 9: cierre del relato «Doce sonrisas», explicación sobre culpa heredada, genética y estigma, y casos reales de hijos que crecieron bajo la sombra de un asesino.">
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="logo.jpg">
+    <link rel="shortcut icon" type="image/jpeg" href="logo.jpg">
+    <link rel="apple-touch-icon" href="logo.jpg">
+    <!-- Google Fonts: Cinzel, Playfair Display e Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        abyss: '#030508',
+                        midnight: '#091320',
+                        slateCard: '#0e1929',
+                        spectral: '#38bdf8',
+                        electric: '#67e8f9',
+                        bone: '#e2e8f0',
+                        silverMuted: '#94a3b8'
+                    },
+                    fontFamily: {
+                        cinzel: ['Cinzel', 'serif'],
+                        playfair: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'spectral': '0 0 28px -6px rgba(56, 189, 248, 0.28)',
+                        'spectral-strong': '0 0 38px rgba(103, 232, 249, 0.38)',
+                        'card-dark': '0 22px 45px -15px rgba(0, 0, 0, 0.92)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #030508;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #030508;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #16253b;
+            border-radius: 4px;
+            border: 1px solid rgba(56, 189, 248, 0.25);
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #38bdf8;
+        }
+
+        .silver-metallic {
+            background: linear-gradient(180deg, #ffffff 0%, #dbeafe 48%, #7dd3fc 82%, #475569 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.95));
+        }
+
+        @keyframes fogDrift {
+            0% { transform: translate3d(-4%, 0, 0) scale(1); opacity: 0.22; }
+            50% { transform: translate3d(4%, -2%, 0) scale(1.06); opacity: 0.38; }
+            100% { transform: translate3d(-4%, 0, 0) scale(1); opacity: 0.22; }
+        }
+        .fog-layer {
+            animation: fogDrift 24s ease-in-out infinite;
+            background: radial-gradient(ellipse at 50% 25%, rgba(56, 189, 248, 0.11) 0%, rgba(9, 19, 32, 0) 70%);
+        }
+
+        .forensic-stamp {
+            border: 1px solid rgba(56, 189, 248, 0.32);
+            background: repeating-linear-gradient(
+                -45deg,
+                rgba(56, 189, 248, 0.05),
+                rgba(56, 189, 248, 0.05) 4px,
+                transparent 4px,
+                transparent 8px
+            );
+        }
+
+        /* Estilo tipográfico de blog forense adaptado a móviles */
+        .blog-content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+            font-size: 1rem;
+            color: #cbd5e1;
+        }
+        @media (min-width: 640px) {
+            .blog-content p {
+                font-size: 1.05rem;
+            }
+        }
+        .blog-content h2 {
+            font-family: 'Cinzel', serif;
+            color: #f8fafc;
+            font-weight: 700;
+            font-size: 1.35rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid rgba(56, 189, 248, 0.25);
+            padding-bottom: 0.4rem;
+        }
+        @media (min-width: 640px) {
+            .blog-content h2 {
+                font-size: 1.75rem;
+                margin-top: 3rem;
+                margin-bottom: 1.25rem;
+            }
+        }
+        .blog-content h3 {
+            font-family: 'Cinzel', serif;
+            color: #67e8f9;
+            font-weight: 600;
+            font-size: 1.15rem;
+            margin-top: 2rem;
+            margin-bottom: 0.6rem;
+        }
+        @media (min-width: 640px) {
+            .blog-content h3 {
+                font-size: 1.3rem;
+                margin-top: 2.25rem;
+            }
+        }
+        .blog-content blockquote {
+            border-left: 3px solid #38bdf8;
+            padding-left: 1rem;
+            margin: 1.75rem 0;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            color: #e2e8f0;
+            background: rgba(14, 25, 41, 0.6);
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+            padding-right: 1rem;
+            border-radius: 0 0.75rem 0.75rem 0;
+        }
+        @media (min-width: 640px) {
+            .blog-content blockquote {
+                padding-left: 1.25rem;
+                padding-top: 1.25rem;
+                padding-bottom: 1.25rem;
+            }
+        }
+        .blog-content ul {
+            list-style-type: disc;
+            padding-left: 1.25rem;
+            margin-bottom: 1.5rem;
+            color: #cbd5e1;
+        }
+        .blog-content li {
+            margin-bottom: 0.75rem;
+            line-height: 1.7;
+        }
+        .biblio-list li {
+            margin-bottom: 0.85rem;
+            padding-left: 1.2rem;
+            text-indent: -1.2rem;
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+        @media (min-width: 640px) {
+            .biblio-list li {
+                padding-left: 1.5rem;
+                text-indent: -1.5rem;
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-spectral/30 selection:text-electric">
+
+    <!-- Lienzo atmosférico -->
+    <canvas id="atmosphereCanvas" class="fixed inset-0 pointer-events-none z-0 opacity-65"></canvas>
+
+    <!-- =====================================================================
+         1. BARRA DE NAVEGACIÓN SUPERIOR (Responsiva)
+         ===================================================================== -->
+    <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-abyss/90 backdrop-blur-md border-b border-spectral/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="relative w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-midnight border border-spectral/40 overflow-hidden flex items-center justify-center shadow-spectral group-hover:border-electric transition-colors shrink-0">
+                        <img src="logo.jpg" alt="Logo El Peregrino de la Medianoche" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-cinzel font-bold text-xs sm:text-base tracking-[0.14em] sm:tracking-[0.16em] text-bone group-hover:text-white transition-colors">
+                            EL PEREGRINO
+                        </span>
+                        <span class="font-cinzel text-[9px] sm:text-xs tracking-[0.2em] sm:tracking-[0.26em] text-spectral uppercase">
+                            DE LA MEDIANOCHE
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Navegación Escritorio -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-silverMuted" aria-label="Navegación principal">
+                    <a href="index.html" class="hover:text-spectral transition-colors">Inicio</a>
+                    <a href="episodios.html" class="hover:text-spectral transition-colors">Episodios</a>
+                    <a href="expedientes.html" aria-current="page" class="text-electric font-semibold relative py-1 after:content-[''] after:absolute after:bottom-0 after:inset-x-0 after:h-0.5 after:bg-electric after:rounded-full">Expedientes</a>
+                    <a href="voces.html" class="hover:text-spectral transition-colors">Voces</a>
+                    <a href="contacto.html" class="hover:text-spectral transition-colors">Nocturnos</a>
+                </nav>
+
+                <!-- Botones y Menú Hamburguesa Móvil -->
+                <div class="flex items-center gap-3">
+                    <a href="expedientes.html" class="hidden sm:inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-slateCard/90 border border-spectral/30 text-silverMuted hover:text-electric hover:border-electric/60 text-xs font-cinzel tracking-wider uppercase transition-all">
+                        <span>← Volver</span>
+                    </a>
+                    <button id="mobileMenuBtn" type="button" aria-expanded="false" aria-label="Abrir menú de navegación" class="lg:hidden p-2.5 rounded-xl bg-slateCard border border-spectral/25 text-bone hover:text-electric focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Panel Desplegable Móvil -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-midnight/95 backdrop-blur-lg border-b border-spectral/20 px-4 pt-3 pb-6 space-y-2.5 shadow-2xl">
+            <a href="index.html" class="block py-2.5 px-3 rounded-lg text-sm text-bone hover:bg-slateCard hover:text-electric transition-colors">Inicio</a>
+            <a href="episodios.html" class="block py-2.5 px-3 rounded-lg text-sm text-bone hover:bg-slateCard hover:text-electric transition-colors">Episodios</a>
+            <a href="expedientes.html" aria-current="page" class="block py-2.5 px-3 rounded-lg bg-spectral/10 text-electric font-medium text-sm">Expedientes</a>
+            <a href="voces.html" class="block py-2.5 px-3 rounded-lg text-sm text-bone hover:bg-slateCard hover:text-electric transition-colors">Voces</a>
+            <a href="contacto.html" class="block py-2.5 px-3 rounded-lg text-sm text-bone hover:bg-slateCard hover:text-electric transition-colors">Nocturnos</a>
+            <div class="pt-2 border-t border-spectral/20">
+                <a href="expedientes.html" class="block py-2 px-3 text-xs font-cinzel tracking-wider text-spectral uppercase">← Volver al Archivo de Expedientes</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         2. CABECERA DEL ARTÍCULO (EXPEDIENTE 09B)
+         ===================================================================== -->
+    <main class="relative z-10 pt-28 sm:pt-36 pb-20 px-4 sm:px-6 lg:px-8">
+        <article class="max-w-4xl mx-auto">
+            
+            <div class="text-center mb-8 sm:mb-12">
+                <div class="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 rounded-full forensic-stamp text-electric text-[10px] sm:text-xs font-cinzel tracking-[0.2em] sm:tracking-[0.24em] uppercase mb-5 shadow-spectral text-center">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
+                    <span>EXP-09B // CAPÍTULO 9 · SEGUNDA PARTE · DESCLASIFICADO</span>
+                </div>
+
+                <h1 class="font-cinzel font-extrabold text-2xl sm:text-4xl md:text-5xl tracking-[0.04em] sm:tracking-[0.06em] leading-tight silver-metallic mb-5">
+                    Culpa Heredada, Sombras del Pasado y Doce Sonrisas
+                </h1>
+
+                <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-4 text-[11px] sm:text-xs font-mono text-silverMuted">
+                    <span>Investigación: Serafín</span>
+                    <span class="hidden sm:inline">•</span>
+                    <span>Lectura: 12 min</span>
+                    <span class="hidden sm:inline">•</span>
+                    <span>Culpa Heredada, Estigma Familiar y Casos Reales</span>
+                </div>
+            </div>
+
+            <!-- Reproductor rápido adaptado -->
+            <div class="rounded-2xl bg-midnight/90 border border-spectral/30 p-4 sm:p-5 mb-10 sm:mb-12 shadow-card-dark flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="flex items-center gap-3 w-full sm:w-auto">
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-spectral/10 border border-spectral/30 flex items-center justify-center text-electric shrink-0">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-cinzel text-xs sm:text-sm font-bold text-bone">Emisión Sonora del Capítulo 9 · Segunda Parte</h4>
+                        <p class="text-[11px] sm:text-xs text-silverMuted">Escucha la segunda parte de «Doce sonrisas», con la explicación y el caso real. Duración por confirmar.</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2 w-full sm:w-auto">
+                    <a href="https://go.ivoox.com/sq/3253800" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-initial px-4 py-2.5 rounded-xl bg-spectral text-abyss font-cinzel font-bold text-xs uppercase tracking-wider text-center hover:bg-electric transition-all shadow-spectral">
+                        iVoox ↗
+                    </a>
+                    <a href="https://open.spotify.com/show/0glqiLXPCzLO9HqSoz14Kx?si=0c21705f3d594815" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-initial px-4 py-2.5 rounded-xl bg-slateCard border border-electric/40 text-electric font-cinzel font-semibold text-xs uppercase tracking-wider text-center hover:bg-electric/15 transition-all">
+                        Spotify ↗
+                    </a>
+                </div>
+            </div>
+
+            <!-- CUERPO DEL EXPEDIENTE -->
+            <div class="blog-content space-y-6 sm:space-y-8">
+
+                <h2>1. Introducción: La Segunda Mitad de la Casa</h2>
+                <p>
+                    En la primera parte de este expediente nos quedamos dentro de la casa de Berges, con la lluvia golpeando las ventanas, un teléfono como único cordón con el mundo seguro y unos golpes en la oscuridad que nadie sabía explicar. Esta segunda parte abre la otra mitad del archivo: la que el capítulo reserva para después del relato, cuando el miedo ya ha hecho su trabajo y toca preguntarse qué significa exactamente heredar una culpa.
+                </p>
+                <p>
+                    Conviene avisar antes de seguir: este expediente analiza el desenlace del relato y la explicación que lo acompaña, así que está pensado para leerse después de escuchar la segunda parte. Quien aún no la haya oído puede detenerse aquí y volver cuando la casa haya terminado de hablar.
+                </p>
+
+                <h2>2. El Relato: Lo que la Casa Guardaba</h2>
+                <p>
+                    La segunda parte de <em>«Doce sonrisas»</em> retoma la noche donde la primera la dejó: Ainoa intentando que una patrulla llegue a Berges mientras la lluvia corta el acceso al pueblo, y Joan escondido en la casa familiar, convencido por un momento de que la amenaza se ha marchado. Es en ese respiro, buscando a oscuras dentro del armario, donde el relato cambia de naturaleza: en un doble fondo aparece un baúl lleno de recortes de periódico sobre «Sonrisa de Hielo», guardados durante veinte años por la madre de los hermanos.
+                </p>
+                <p>
+                    Los recortes cuentan la historia que la familia nunca contó. El asesino de la ficción no es un extraño que ha elegido aquella casa por azar: es el padre de Joan y Ainoa, al que creían muerto, encerrado desde hace dos décadas y denunciado en su día por la propia madre cuando sus hijos iban a convertirse en sus últimas víctimas. La casa cerrada, la huida de Berges, el silencio materno y el miedo ante el regreso de Joan encajan de golpe, y encajan de la peor manera posible: protegiendo a los hijos, la madre les entregó una biografía editada, y esa edición es la que deja a Joan solo, sin saber contra quién se está escondiendo.
+                </p>
+                <p>
+                    A partir de ahí el relato aprieta con objetos muy concretos: un maniquí plantado en medio del pasillo con un símbolo en la frente, una batería que muere en el peor momento, unas llaves que ya no están donde Joan las dejó y una voz que ya no llama a una víctima cualquiera, sino a un hijo. El cierre no se reproduce en este expediente; basta decir que la casa devuelve la última palabra y que el silencio que sigue es de los que se quedan en el oído. «Sonrisa de Hielo» y el psiquiátrico «La Rosa de Oro» pertenecen, como ya se advirtió en la primera parte, a la ficción del relato.
+                </p>
+                <blockquote>
+                    «Lo peor no es lo que se esconde bajo la cama… sino lo que dejamos que entre en nuestra mente.»
+                </blockquote>
+
+                <h2>3. La Explicación: ¿Se Hereda la Culpa?</h2>
+                <p>
+                    La pregunta que el capítulo pone sobre la mesa es incómoda porque mezcla tres cosas distintas. La primera es social: la sociedad tiende a proyectar sobre los hijos los pecados de los padres, y ese «ese es el hijo de…» puede convertirse en una carga interna, en un conflicto permanente entre amar a un padre y odiar lo que hizo. La segunda es psicológica: crecer con un secreto familiar organiza la identidad, aunque el hecho original nunca se nombre. Y la tercera es biológica: si ciertos rasgos asociados a la psicopatía pueden transmitirse de generación en generación.
+                </p>
+                <p>
+                    Sobre esta última, la ciencia es más prudente que el titular. Los estudios con gemelos estiman que los factores genéticos explican en torno al 40–60 % de la varianza de los rasgos psicopáticos en las poblaciones estudiadas, pero una heredabilidad así no es un destino individual: describe diferencias entre personas de un grupo, no sentencia a ningún niño concreto. Los genes pueden predisponer; el ambiente —la crianza, la estabilidad, la violencia o su ausencia, las oportunidades— modula si esa predisposición se expresa y cómo. Conviene además no confundir psicopatía, enfermedad mental grave y criminalidad, que no son sinónimos aunque el lenguaje cotidiano los mezcle.
+                </p>
+                <p>
+                    La literatura sobre familiares de asesinos describe precisamente ese peso que no viene de la sangre, sino de la mirada ajena: estigma externo e interno, culpa internalizada, síntomas relacionados con el trauma y una identidad que hay que renegociar una y otra vez. Una tesis reciente que analizó seis biografías de hijos de asesinos en serie encontró esos mismos fenómenos de forma recurrente, y los estudios clásicos sobre parientes de homicidas ya describían las estrategias con las que esas familias gestionan el estigma: controlar qué se cuenta, a quién y cómo presentarse ante los demás. La culpa, en sentido estricto, no se hereda; lo que se hereda es la historia, el apellido y el silencio, y con eso ya hay carga suficiente.
+                </p>
+
+                <h2>4. Casos Reales: Crecer Bajo la Sombra de un Asesino</h2>
+                <p>
+                    El caso real del capítulo es el de Charles Manson y Matthew Roberts, y merece contarse con una precisión que el propio expediente debe a los nocturnos, porque la historia real es más extraña —y más instructiva— que su versión resumida. A su alrededor, otros hijos e hijas de asesinos conocidos permiten ver el fenómeno completo: qué ocurre cuando la sombra es real, cuando es solo creída y cuando se decide salir de ella en público.
+                </p>
+
+                <h3>4.1. Charles Manson y Matthew Roberts: la herencia que no era</h3>
+                <p>
+                    Los hechos judiciales están claros: Charles Manson, líder de la llamada Familia Manson, ordenó los asesinatos Tate-LaBianca de agosto de 1969 —Sharon Tate y cuatro personas más la primera noche, Leno y Rosemary LaBianca la segunda— y fue condenado en 1971, junto a varios seguidores, por esos crímenes y por los de Gary Hinman y Donald Shea; murió en prisión en 2017. Matthew Roberts, nacido el 22 de marzo de 1968 y dado en adopción, buscó a su madre biológica ya adulto, hacia 1998. Según su testimonio, ella le contó que había conocido a Manson en San Francisco en 1967 y que había sido violada durante una orgía con drogas, y que Manson era su padre. El parecido físico era llamativo, Roberts escribió a Manson en prisión y recibió cartas en las que este decía recordar a su madre, y durante años vivió convencido de llevar la sangre de uno de los criminales más odiados del siglo XX, con la mezcla de miedo, fascinación y rechazo que él mismo describió en entrevistas.
+                </p>
+                <p>
+                    Aquí viene la corrección importante: esa paternidad nunca quedó establecida y la evidencia genética disponible la contradice. En 2012, CNN facilitó una prueba de ADN entre Roberts y Jason Freeman, nieto reconocido de Manson, comparando el cromosoma Y que Manson habría transmitido a sus descendientes varones; el laboratorio concluyó que ambos no compartían ascendencia biológica común. Roberts puso en duda la prueba durante años, pero trabajos genealógicos posteriores tampoco sostuvieron el parentesco. Es decir: el caso que el capítulo presenta como «el hijo de Manson» es, con los datos actuales, el de un hombre que <em>creyó</em> serlo durante media vida. Lejos de debilitar el tema del episodio, eso lo afila: la culpa heredada no necesita ni siquiera ser biológicamente verdadera para pesar; basta una historia creíble, un parecido en el espejo y un apellido que nadie quiere pronunciar.
+                </p>
+
+                <h3>4.2. Jason Freeman: el nieto que quiso enterrar el apellido</h3>
+                <p>
+                    La otra cara del mismo caso sí tiene descendencia documentada. El hijo mayor de Manson, Charles Manson Jr., se cambió el nombre por Jay White para alejarse de su padre y murió por suicidio en 1993, a los 37 años, dejando un hijo, Jason Freeman, al que apenas conoció. Freeman contó en 2012 que su padre se había mantenido lejos para protegerle de la «maldición» familiar y que él salía en público para romperla: «vine a enterrar su nombre». En 2018, un tribunal de California le reconoció como pariente adulto competente más cercano y le entregó los restos de Manson, aunque la relación biológica siguió discutiéndose en litigios posteriores sobre la herencia y nunca se confirmó mediante una prueba de ADN ordenada judicialmente. Entre el padre que se borró el nombre y el hijo que decidió pronunciarlo, hay dos maneras opuestas de cargar la misma sombra.
+                </p>
+
+                <h3>4.3. Melissa Moore: la hija del «Happy Face Killer»</h3>
+                <p>
+                    Keith Hunter Jesperson, camionero de larga distancia, asesinó al menos a ocho mujeres entre 1990 y 1995 y firmaba sus cartas a la prensa y a las autoridades con una cara sonriente, de ahí el apodo. Su hija Melissa Moore tenía 15 años en 1995 cuando su madre le contó que su padre estaba en prisión por asesinato. Moore ha relatado que de niña había visto señales —crueldad con animales que entonces no supo interpretar— y que durante años vivió ocultando quién era su padre, hasta contarlo en su memoria <em>Shattered Silence</em> (2009) y en el pódcast <em>Happy Face</em> (2018). Su caso muestra el otro extremo del de Joan y Ainoa: no un secreto guardado en un baúl, sino una verdad que llega de golpe en la adolescencia y obliga a releer toda la infancia.
+                </p>
+
+                <h3>4.4. Kerri Rawson: la hija de BTK</h3>
+                <p>
+                    Dennis Rader, conocido como BTK, cometió diez asesinatos en Kansas entre 1974 y 1991 mientras llevaba una vida aparentemente ejemplar: veterano, presidente de su iglesia y jefe de exploradores. Su hija Kerri Rawson tenía 26 años cuando, el 25 de febrero de 2005, un agente del FBI llamó a su puerta y le dijo que su padre había sido detenido. La investigación había llegado hasta Rader en parte gracias a una muestra de ADN de la propia Kerri, conservada en sus historiales médicos universitarios, que coincidía con el perfil familiar del asesino. Rawson contó su proceso en <em>A Serial Killer's Daughter</em> (2019) y se ha convertido en defensora de las víctimas y de las familias de los agresores, colaborando incluso con las fuerzas del orden en la revisión de posibles víctimas adicionales de su padre. Es quizá el ejemplo más claro de la tesis del capítulo: la hija no heredó el crimen; heredó la tarea de decidir qué hacer con él.
+                </p>
+
+                <h3>4.5. Qué tienen en común estos expedientes</h3>
+                <p>
+                    Roberts creyó ser hijo de Manson sin serlo; Freeman creció sin padre por culpa del apellido; Moore y Rawson descubrieron de golpe que el hombre de casa era un asesino. En los cuatro casos, el daño documentado no es una predisposición a matar, sino estigma, vergüenza, hipervigilancia sobre la propia identidad y la sospecha ajena de que «algo» debe de llevarse en la sangre. La ciencia de la explicación y los casos reales apuntan en la misma dirección: los rasgos pueden predisponer, la historia familiar puede herir y la sociedad puede señalar, pero ninguno de los tres factores escribe por sí solo la vida de un hijo.
+                </p>
+
+                <h2>5. Cierre del Expediente: Objetos que se Entregan</h2>
+                <p>
+                    El capítulo se despide guardando un recorte de periódico «con los demás», junto a la imagen de una maleta dejada en la consigna de una estación y una misma hora escrita al dorso que nadie recuerda haber escrito. Es una semilla más de esas que la temporada va dejando sin explicar, y este expediente la registra sin forzarla: hay objetos que no se heredan, se entregan de mano en mano, y papeles que una madre guarda veinte años en un doble fondo acaban pesando más que cualquier testamento.
+                </p>
+                <p>
+                    Queda la pregunta con la que el Peregrino cierra la emisión y con la que se cierra también este archivo: si somos solo el reflejo de quienes vinieron antes, o si podemos decidir quiénes somos realmente. Los casos reales de esta segunda parte sugieren que la respuesta no está en la sangre, sino en lo que cada uno hace con la historia que le tocó cargar.
+                </p>
+
+                <!-- BIBLIOGRAFÍA -->
+                <div class="mt-14 pt-8 border-t border-spectral/30">
+                    <h3 class="font-cinzel text-lg sm:text-xl font-bold text-bone mb-6 uppercase tracking-wider">6. Bibliografía y Referencias</h3>
+                    <ul class="biblio-list font-mono space-y-3">
+                        <li>Britannica. <em>Charles Manson</em> y <em>Tate murders</em>: cronología de los asesinatos Tate-LaBianca (agosto de 1969) y condenas de 1971.</li>
+                        <li>Marquez, M. (2012). Two men relate to same haunting specter — Charles Manson. <em>CNN</em>, 24 de abril de 2012: búsqueda de Matthew Roberts, Jason Freeman y prueba de ADN que concluyó que no compartían ascendencia biológica común.</li>
+                        <li>Junewicz, A., &amp; Billick, S. B. (2021). Preempting the development of antisocial behavior and psychopathic traits. <em>Journal of the American Academy of Psychiatry and the Law</em>, 49(1), 66-76: heredabilidad estimada de los rasgos psicopáticos (40-60 % de la varianza) y peso del ambiente.</li>
+                        <li>May, H. (2000). «Murderers' relatives»: Managing stigma, negotiating identity. <em>Journal of Contemporary Ethnography</em>, 29(2), 198-221.</li>
+                        <li>Krasowski, M. (2023). <em>Carrying the Burden: A Study on the Reported Experiences and the Lifelong Impact of Growing up with a Serial Killer Parent</em>. Tesis de máster, Ontario Tech University: estigmatización interna y externa, culpa internalizada y síntomas de trauma en hijos de asesinos en serie.</li>
+                        <li>Moore, M. G., &amp; Cook, M. B. (2009). <em>Shattered Silence: The Untold Story of a Serial Killer's Daughter</em>. Cedar Fort.</li>
+                        <li>Rawson, K. (2019). <em>A Serial Killer's Daughter: My Story of Faith, Love, and Overcoming</em>. Thomas Nelson.</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Navegación inferior adaptada -->
+            <div class="mt-14 pt-8 border-t border-spectral/20 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <a href="expedientes.html" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-slateCard border border-spectral/30 text-bone font-cinzel text-xs uppercase tracking-wider text-center hover:border-electric hover:text-electric transition-all">
+                    ← Volver al Archivo de Expedientes
+                </a>
+                <a href="expediente-09a.html" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-gradient-to-r from-spectral to-electric text-abyss font-cinzel font-bold text-xs uppercase tracking-wider text-center hover:brightness-110 transition-all shadow-spectral">
+                    Ver Expediente Anterior (EXP-09A) →
+                </a>
+            </div>
+
+        </article>
+    </main>
+
+    <!-- =====================================================================
+         3. FOOTER
+         ===================================================================== -->
+    <footer class="relative z-10 bg-abyss border-t border-spectral/15 py-12 sm:py-14">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="font-playfair italic text-base sm:text-xl text-bone/95 max-w-2xl mx-auto mb-8 leading-relaxed">
+                «Buenas noches, nocturnos... Y que tengáis dulces sueños, si es que os atrevéis a cerrar los ojos.»
+            </p>
+
+            <nav class="flex flex-wrap items-center justify-center gap-x-5 sm:gap-x-7 gap-y-3 text-xs font-cinzel tracking-widest uppercase text-silverMuted mb-8" aria-label="Enlaces del pie de página">
+                <a href="index.html" class="hover:text-electric transition-colors">Inicio</a>
+                <a href="episodios.html" class="hover:text-electric transition-colors">Episodios</a>
+                <a href="expedientes.html" class="text-electric">Expedientes</a>
+                <a href="voces.html" class="hover:text-electric transition-colors">Voces</a>
+                <a href="contacto.html" class="hover:text-electric transition-colors">Contacto</a>
+                <span class="text-spectral/30 hidden sm:inline">|</span>
+                <a href="https://go.ivoox.com/sq/3253800" target="_blank" rel="noopener noreferrer" class="hover:text-electric transition-colors">iVoox ↗</a>
+                <a href="https://open.spotify.com/show/0glqiLXPCzLO9HqSoz14Kx" target="_blank" rel="noopener noreferrer" class="hover:text-electric transition-colors">Spotify ↗</a>
+            </nav>
+
+            <p class="text-xs text-silverMuted/60">
+                © 2026–2027 El Peregrino de la Medianoche.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Script de atmósfera nocturna y menú móvil -->
+    <script>
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+
+        const atmoCanvas = document.getElementById('atmosphereCanvas');
+        const atmoCtx = atmoCanvas.getContext('2d');
+        let raindrops = [];
+        let motes = [];
+
+        function initAtmosphere() {
+            atmoCanvas.width = window.innerWidth;
+            atmoCanvas.height = window.innerHeight;
+
+            raindrops = Array.from({ length: 40 }, () => ({
+                x: Math.random() * atmoCanvas.width,
+                y: Math.random() * atmoCanvas.height,
+                len: Math.random() * 12 + 6,
+                speed: Math.random() * 3.5 + 3,
+                opacity: Math.random() * 0.15 + 0.04
+            }));
+
+            motes = Array.from({ length: 20 }, () => ({
+                x: Math.random() * atmoCanvas.width,
+                y: Math.random() * atmoCanvas.height,
+                r: Math.random() * 1.5 + 0.4,
+                vx: (Math.random() - 0.5) * 0.18,
+                vy: -Math.random() * 0.2 - 0.04,
+                alpha: Math.random() * 0.35 + 0.1
+            }));
+        }
+
+        function renderAtmosphere() {
+            atmoCtx.clearRect(0, 0, atmoCanvas.width, atmoCanvas.height);
+
+            atmoCtx.lineWidth = 1;
+            raindrops.forEach(drop => {
+                atmoCtx.beginPath();
+                atmoCtx.strokeStyle = `rgba(103, 232, 249, ${drop.opacity})`;
+                atmoCtx.moveTo(drop.x, drop.y);
+                atmoCtx.lineTo(drop.x - 1.2, drop.y + drop.len);
+                atmoCtx.stroke();
+
+                drop.y += drop.speed;
+                drop.x -= 0.5;
+                if (drop.y > atmoCanvas.height) {
+                    drop.y = -drop.len;
+                    drop.x = Math.random() * atmoCanvas.width;
+                }
+            });
+
+            motes.forEach(m => {
+                atmoCtx.beginPath();
+                atmoCtx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
+                atmoCtx.fillStyle = `rgba(56, 189, 248, ${m.alpha})`;
+                atmoCtx.fill();
+
+                m.x += m.vx;
+                m.y += m.vy;
+                if (m.y < 0) m.y = atmoCanvas.height;
+                if (m.x < 0) m.x = atmoCanvas.width;
+                if (m.x > atmoCanvas.width) m.x = 0;
+            });
+
+            requestAnimationFrame(renderAtmosphere);
+        }
+
+        window.addEventListener('resize', initAtmosphere);
+
+        window.onload = function() {
+            initAtmosphere();
+            renderAtmosphere();
+        };
+    </script>
+</body>
+</html>
