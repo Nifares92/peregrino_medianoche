@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expediente EXP-NAV: El Diezmo de la Nieve, Folclore Pagano y el Sacrificio del Solsticio | El Peregrino de la Medianoche</title>
+    <meta name="description" content="Análisis en profundidad del Especial de Navidad: mecánica del aislamiento invernal, fisiología del miedo, antropología del solsticio, psicología de la culpa ritual y casos documentados.">
+    
+    <!-- Google Fonts: Cinzel, Playfair Display e Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        abyss: '#030508',
+                        midnight: '#091320',
+                        slateCard: '#0e1929',
+                        spectral: '#38bdf8',
+                        electric: '#67e8f9',
+                        bone: '#e2e8f0',
+                        silverMuted: '#94a3b8'
+                    },
+                    fontFamily: {
+                        cinzel: ['Cinzel', 'serif'],
+                        playfair: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'spectral': '0 0 28px -6px rgba(56, 189, 248, 0.28)',
+                        'spectral-strong': '0 0 38px rgba(103, 232, 249, 0.38)',
+                        'card-dark': '0 22px 45px -15px rgba(0, 0, 0, 0.92)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #030508;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #030508;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #16253b;
+            border-radius: 4px;
+            border: 1px solid rgba(56, 189, 248, 0.25);
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #38bdf8;
+        }
+
+        .silver-metallic {
+            background: linear-gradient(180deg, #ffffff 0%, #dbeafe 48%, #7dd3fc 82%, #475569 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.95));
+        }
+
+        @keyframes fogDrift {
+            0% { transform: translate3d(-4%, 0, 0) scale(1); opacity: 0.22; }
+            50% { transform: translate3d(4%, -2%, 0) scale(1.06); opacity: 0.38; }
+            100% { transform: translate3d(-4%, 0, 0) scale(1); opacity: 0.22; }
+        }
+        .fog-layer {
+            animation: fogDrift 24s ease-in-out infinite;
+            background: radial-gradient(ellipse at 50% 25%, rgba(56, 189, 248, 0.11) 0%, rgba(9, 19, 32, 0) 70%);
+        }
+
+        .forensic-stamp {
+            border: 1px solid rgba(56, 189, 248, 0.32);
+            background: repeating-linear-gradient(
+                -45deg,
+                rgba(56, 189, 248, 0.05),
+                rgba(56, 189, 248, 0.05) 4px,
+                transparent 4px,
+                transparent 8px
+            );
+        }
+
+        .blog-content p {
+            margin-bottom: 1.55rem;
+            line-height: 1.88;
+            font-size: 1rem;
+            color: #cbd5e1;
+        }
+        @media (min-width: 640px) {
+            .blog-content p {
+                font-size: 1.06rem;
+            }
+        }
+        .blog-content h2 {
+            font-family: 'Cinzel', serif;
+            color: #f8fafc;
+            font-weight: 700;
+            font-size: 1.35rem;
+            margin-top: 2.8rem;
+            margin-bottom: 1.1rem;
+            border-bottom: 1px solid rgba(56, 189, 248, 0.25);
+            padding-bottom: 0.45rem;
+        }
+        @media (min-width: 640px) {
+            .blog-content h2 {
+                font-size: 1.75rem;
+                margin-top: 3.3rem;
+                margin-bottom: 1.35rem;
+            }
+        }
+        .blog-content h3 {
+            font-family: 'Cinzel', serif;
+            color: #67e8f9;
+            font-weight: 600;
+            font-size: 1.15rem;
+            margin-top: 2.1rem;
+            margin-bottom: 0.7rem;
+        }
+        @media (min-width: 640px) {
+            .blog-content h3 {
+                font-size: 1.3rem;
+                margin-top: 2.4rem;
+            }
+        }
+        .blog-content blockquote {
+            border-left: 3px solid #38bdf8;
+            padding-left: 1.15rem;
+            margin: 1.9rem 0;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            color: #e2e8f0;
+            background: rgba(14, 25, 41, 0.62);
+            padding-top: 1.15rem;
+            padding-bottom: 1.15rem;
+            padding-right: 1.15rem;
+            border-radius: 0 0.75rem 0.75rem 0;
+        }
+        .biblio-list li {
+            margin-bottom: 0.9rem;
+            padding-left: 1.3rem;
+            text-indent: -1.3rem;
+            font-size: 0.88rem;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-spectral/30 selection:text-electric">
+
+    <!-- Lienzo atmosférico -->
+    <canvas id="atmosphereCanvas" class="fixed inset-0 pointer-events-none z-0 opacity-65"></canvas>
+
+    <!-- =====================================================================
+         1. BARRA DE NAVEGACIÓN SUPERIOR
+         ===================================================================== -->
+    <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-abyss/90 backdrop-blur-md border-b border-spectral/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <a href="index.html" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="relative w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-midnight border border-spectral/40 overflow-hidden flex items-center justify-center shadow-spectral group-hover:border-electric transition-colors shrink-0">
+                        <img src="logo.jpg" alt="Logo El Peregrino de la Medianoche" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-cinzel font-bold text-xs sm:text-base tracking-[0.14em] sm:tracking-[0.16em] text-bone group-hover:text-white transition-colors">
+                            EL PEREGRINO
+                        </span>
+                        <span class="font-cinzel text-[9px] sm:text-xs tracking-[0.2em] sm:tracking-[0.26em] text-spectral uppercase">
+                            DE LA MEDIANOCHE
+                        </span>
+                    </div>
+                </a>
+
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-silverMuted" aria-label="Navegación principal">
+                    <a href="index.html" class="hover:text-spectral transition-colors">Inicio</a>
+                    <a href="episodios.html" class="hover:text-spectral transition-colors">Episodios</a>
+                    <a href="expedientes.html" aria-current="page" class="text-electric font-semibold relative py-1 after:content-[''] after:absolute after:bottom-0 after:inset-x-0 after:h-0.5 after:bg-electric after:rounded-full">Expedientes</a>
+                    <a href="voces.html" class="hover:text-spectral transition-colors">Voces</a>
+                    <a href="contacto.html" class="hover:text-spectral transition-colors">Nocturnos</a>
+                </nav>
+
+                <div class="flex items-center gap-3">
+                    <a href="expedientes.html" class="hidden sm:inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-slateCard/90 border border-spectral/30 text-silverMuted hover:text-electric hover:border-electric/60 text-xs font-cinzel tracking-wider uppercase transition-all">
+                        <span>← Volver</span>
+                    </a>
+                    <button id="mobileMenuBtn" type="button" aria-expanded="false" aria-label="Abrir menú de navegación" class="lg:hidden p-2.5 rounded-xl bg-slateCard border border-spectral/25 text-bone hover:text-electric focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobileMenu" class="hidden lg:hidden bg-midnight/95 backdrop-blur-lg border-b border-spectral/20 px-4 pt-3 pb-6 space-y-2.5 shadow-2xl">
+            <a href="index.html" class="block py-2.5 px-3 rounded-lg text-sm text-bone hover:bg-slateCard hover:text-electric transition-colors">Inicio</a>
+            <a href="episodios.html" class="block py-2.5 px-3 rounded-lg text-sm text-bone hover:bg-slateCard hover:text-electric transition-colors">Episodios</a>
+            <a href="expedientes.html" aria-current="page" class="block py-2.5 px-3 rounded-lg bg-spectral/10 text-electric font-medium text-sm">Expedientes</a>
+            <a href="voces.html" class="block py-2.5 px-3 rounded-lg text-sm text-bone hover:bg-slateCard hover:text-electric transition-colors">Voces</a>
+            <a href="contacto.html" class="block py-2.5 px-3 rounded-lg text-sm text-bone hover:bg-slateCard hover:text-electric transition-colors">Nocturnos</a>
+            <div class="pt-2 border-t border-spectral/20">
+                <a href="expedientes.html" class="block py-2 px-3 text-xs font-cinzel tracking-wider text-spectral uppercase">← Volver al Archivo de Expedientes</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         2. CABECERA DEL ARTÍCULO
+         ===================================================================== -->
+    <main class="relative z-10 pt-28 sm:pt-36 pb-20 px-4 sm:px-6 lg:px-8">
+        <article class="max-w-4xl mx-auto">
+            
+            <div class="text-center mb-8 sm:mb-12">
+                <div class="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 rounded-full forensic-stamp text-electric text-[10px] sm:text-xs font-cinzel tracking-[0.2em] sm:tracking-[0.24em] uppercase mb-5 shadow-spectral text-center">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
+                    <span>EXP-NAV // ESPECIAL DE NAVIDAD · ENSAYO DE INVESTIGACIÓN</span>
+                </div>
+
+                <h1 class="font-cinzel font-extrabold text-2xl sm:text-4xl md:text-5xl tracking-[0.04em] sm:tracking-[0.06em] leading-tight silver-metallic mb-5">
+                    El Diezmo de la Nieve: Por Qué el Invierno Exige Culpa
+                </h1>
+
+                <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-4 text-[11px] sm:text-xs font-mono text-silverMuted">
+                    <span>Dirección: Serafín</span>
+                    <span class="hidden sm:inline">•</span>
+                    <span>Lectura: 22 min</span>
+                    <span class="hidden sm:inline">•</span>
+                    <span>Antropología, Psicología del Aislamiento y Derecho Penal</span>
+                </div>
+            </div>
+
+            <!-- Reproductor rápido -->
+            <div class="rounded-2xl bg-midnight/90 border border-spectral/30 p-4 sm:p-5 mb-10 sm:mb-12 shadow-card-dark flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="flex items-center gap-3 w-full sm:w-auto">
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-spectral/10 border border-spectral/30 flex items-center justify-center text-electric shrink-0">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-cinzel text-xs sm:text-sm font-bold text-bone">Especial de Navidad · 33 min</h4>
+                        <p class="text-[11px] sm:text-xs text-silverMuted">Dramatización «El Diezmo de la Nieve» y análisis del solsticio.</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2 w-full sm:w-auto">
+                    <a href="https://go.ivoox.com/sq/3253800" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-initial px-4 py-2.5 rounded-xl bg-spectral text-abyss font-cinzel font-bold text-xs uppercase tracking-wider text-center hover:bg-electric transition-all shadow-spectral">
+                        iVoox ↗
+                    </a>
+                    <a href="https://open.spotify.com/show/0glqiLXPCzLO9HqSoz14Kx?si=0c21705f3d594815" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-initial px-4 py-2.5 rounded-xl bg-slateCard border border-electric/40 text-electric font-cinzel font-semibold text-xs uppercase tracking-wider text-center hover:bg-electric/15 transition-all">
+                        Spotify ↗
+                    </a>
+                </div>
+            </div>
+
+            <!-- CUERPO ANALÍTICO -->
+            <div class="blog-content space-y-6 sm:space-y-8">
+                
+                <h2>1. El Problema de Fondo: La Geografía Como Máquina de Creencia</h2>
+                <p>
+                    Cuando escuchamos una historia como <em>«El Diezmo de la Nieve»</em> —un fotógrafo que pierde el coche en un puerto helado, baja a una aldea sin luces navideñas y termina sedado con tejo y adormidera ante una hoguera—, el impulso habitual es leerlo como una metáfora de la Navidad pagana o un simple chiste de <em>folk horror</em>. Sin embargo, el interés real del episodio no está en el disfraz del pueblo, sino en cómo funciona la mente humana cuando el entorno deja de ofrecer alternativas materiales.
+                </p>
+                <p>
+                    En las economías de subsistencia de montaña, el invierno no es una estación poética: es un cuello de botella biológico. Si la cosecha de otoño fue escasa, si la epizootia diezma el ganado o si un alud corta el paso durante meses, la comunidad no dispone de seguros, reservas logísticas ni explicación técnica inmediata. En ese vacío, el cerebro humano hace lo que mejor sabe hacer para tolerar la impotencia: <strong>construye una causalidad moral</strong>. Si el frío mata, es porque alguien ofendió a la tierra; si la tierra está ofendida, algo tiene que pagarlo.
+                </p>
+                <p>
+                    El «diezmo» aparece así como una tecnología psicológica perversa. Reparte la angustia colectiva en un gesto concreto y visible. Mientras haya un culpable señalado, un conjuro recitado o una ofrenda depositada en el lindero, el grupo siente que conserva un mínimo de control sobre un clima que en realidad le es indiferente.
+                </p>
+
+                <h2>2. Química del Engaño: Por Qué la Hospitalidad Envenenada Funciona</h2>
+                <p>
+                    En el relato de Valdecerro, el giro decisivo no ocurre con un cuchillo en la puerta, sino con una copa caliente ofrecida junto al fuego. Esa elección narrativa es mucho más realista de lo que parece. Las plantas asociadas desde antiguo al invierno y a los ritos funerarios —como el tejo (<em>Taxus baccata</em>), el beleño, la belladona o las adormideras— combinan dos efectos que paralizan cualquier defensa: alteran la percepción y anulan la respuesta motora.
+                </p>
+                <p>
+                    Desde el punto de vista de la víctima, el veneno en el vaso explota un sesgo cognitivo muy estudiado: el <strong>marco de reciprocidad</strong>. Quien llega helado tras caminar entre ventisqueros asocia calor, bebida y techo con salvación. Rechazar la copa exige romper un guion social básico en un instante en que el cansancio y la hipotermia leve ya han mermado la corteza prefrontal. Cuando el cuerpo nota la pesadez, suele ser tarde para calcular una huida; y lo que queda es la lucidez atrapada dentro de un músculo que no obedece.
+                </p>
+
+                <blockquote>
+                    «El horror más eficaz de una emboscada invernal no es el ruido de la cerradura al echarse, sino el instante en que el calor del vaso te convence de que ya estás a salvo.»
+                </blockquote>
+
+                <h2>3. La Psicología de la Complicidad: Cómo un Pueblo Acepta el Crimen</h2>
+                <p>
+                    La segunda pieza que hay que explicar —y la que más cuesta creer desde una ciudad iluminada— es la unanimidad. En la ficción, treinta vecinos callados alrededor de una hoguera parecen un coro teatral. En la realidad, para que un grupo participe o calle ante un acto violento motivado por creencias, tienen que darse tres engranajes muy concretos.
+                </p>
+
+                <h3>Aislamiento Epistémico y Cierre de Fronteras</h3>
+                <p>
+                    Cuando un valle pierde comunicación física y mediática, desaparece el «grupo de referencia externo» que corrige los delirios. Si nadie de fuera entra a decir que una epidemia porcina es un virus o que una sequía es un patrón atmosférico, las hipótesis locales dejan de competir con la realidad y pasan a funcionar como hechos.
+                </p>
+
+                <h3>Desplazamiento del Sujeto Moral</h3>
+                <p>
+                    En los crímenes de corte ritual o supersticioso, el agresor rara vez se describe a sí mismo como cruel; se describe como <strong>administrador de un mal menor</strong>. Al nombrar a la víctima como «ofrenda», «maldición» o «impureza», el lenguaje reduce la empatía automática. El forastero —alguien sin apellidos en el padrón ni lazos cotidianos— es el candidato perfecto para ese desplazamiento porque su ausencia no desgarra la red interna del pueblo.
+                </p>
+
+                <h3>Conformidad por Miedo a la Sospecha</h3>
+                <p>
+                    Tampoco todos los miembros de una comunidad creen con la misma intensidad. Muchos callan por algo más prosaico: quien cuestiona el rito en una aldea cerrada corre el riesgo de pasar de testigo a sospechoso. El silencio colectivo se sostiene así por una mezcla de fe sincera en unos pocos y miedo a la exclusión en el resto.
+                </p>
+
+                <h2>4. Qué Dicen los Archivos: Casos Para Entender el Mecanismo</h2>
+                <p>
+                    Para no quedarnos en la teoría, conviene contrastar estos mecanismos con expedientes reales donde la creencia en lo oculto o la presión del entorno empujaron a personas ordinarias a cruzar el umbral. No son casos idénticos entre sí —uno nace de la magia popular, otro del duelo familiar, otro de una estructura estatal—, pero comparten el mismo fondo: cuando el mundo deja de ofrecer explicaciones útiles, la comunidad fabrica una que sí puede ejecutar.
+                </p>
+
+                <h3>Ringtown, Pensilvania (1934): Cuando la Magia Popular Se Vuelve Sentencia</h3>
+                <p>
+                    En la Nochebuena de 1934, <strong>Albert Shinsky</strong> mató en su granja a <strong>Susan Mumma</strong> y a su hija <strong>Anna</strong>, de seis años, tras haberlas recibido en un contexto atravesado por prácticas locales de <em>pow-wow</em> y lecturas esotéricas. Lo relevante aquí no es el morbo del hallazgo en el granero, sino la arquitectura mental del acusado: Shinsky venía arrastrando pérdidas materiales y enfermedad doméstica, y utilizó un repertorio mágico sincrético para convertir una desgracia inmanejable en un deber de purga. Su falta de arrepentimiento en el juicio de 1935 ilustra lo difícil que es reinsertar un delito en la categoría de «asesinato» cuando el autor lo codificó como «limpieza».
+                </p>
+                <p>
+                    El caso es especialmente útil para entender «El Diezmo de la Nieve» porque no requiere un pueblo entero conspirando. Basta una persona aislada, un repertorio de creencias disponible en su cultura —el <em>pow-wow</em> de los Pennsylvania Dutch mezclaba oración, remedio casero y protección contra el mal— y una racha de desgracias que pide un responsable. La creencia no crea el impulso de la nada; le da un guion, un vocabulario y una coartada moral. Cuando el tribunal intentó juzgar el acto, se encontró con un hombre que no se defendía negando los hechos, sino reivindicando su sentido. Esa es la marca del crimen ritual sincero: el autor no huye de la explicación, la exhibe.
+                </p>
+
+                <h3>Clonmel, Irlanda (1895): El Duelo Que Convierte a la Esposa en Extraña</h3>
+                <p>
+                    El caso de <strong>Bridget Cleary</strong> muestra otro resorte distinto: no el del forastero anónimo, sino el de la propia familia. Tras enfermar y debilitarse, su marido y allegados la sometieron a quemaduras y coacciones convencidos de que había sido reemplazada por un ser feérico. Aquí el mecanismo central es la <strong>negación del deterioro real</strong>: ante la impotencia médica y el miedo a perder a quien se ama, el grupo prefiere fabricar una impostura sobrenatural antes que aceptar la enfermedad.
+                </p>
+                <p>
+                    La antropóloga Angela Bourke, que reconstruyó el caso a partir de las actas, subraya algo incómodo: los participantes no eran «primitivos» al margen de su época. Bridget era una mujer moderna para su entorno, con oficio y cierta independencia, y eso mismo la hacía sospechosa a ojos de una comunidad que leía la desviación como señal. La creencia en los <em>fairies</em> funcionó como un lenguaje compartido para decir lo que no se podía decir en voz alta: que la enfermedad asustaba, que la mujer había cambiado, que alguien tenía que hacer algo. El rito de «expulsar» al impostor permitió a la familia actuar en lugar de esperar, y esa sensación de agencia es exactamente la que el diezmo ofrece a Valdecerro.
+                </p>
+
+                <h3>Kruszyniany y los «Vampiros» de Europa Oriental: El Miedo Que Se Hereda</h3>
+                <p>
+                    En buena parte de la Europa oriental rural, durante los siglos XVIII y XIX, las epidemias y las muertes encadenadas en una misma casa se explicaban a menudo por la acción de un difunto que no descansaba. Las exhumaciones rituales —abrir la tumba, buscar signos de «vida» en el cadáver, clavar, quemar o decapitar— están documentadas en informes de cirujanos militares y autoridades ilustradas que intentaban frenarlas. Lo importante no es la truculencia, sino la lógica: si la muerte se repite, tiene que haber un agente; si hay un agente, tiene que haber un procedimiento.
+                </p>
+                <p>
+                    Este patrón ayuda a entender por qué el sacrificio del forastero resulta verosímil en la ficción. La comunidad no necesita odiar a la víctima; necesita cerrar la serie de desgracias. El procedimiento ritual convierte una cadena aleatoria de pérdidas en una historia con principio, culpable y final. Y una vez que el rito se ha ejecutado una vez y la desgracia remite —porque las epidemias remiten solas—, el pueblo aprende la lección equivocada: que el diezmo funciona. La próxima vez que el invierno apriete, el guion ya estará escrito.
+                </p>
+
+                <h3>Los Andes y la Arqueología del Sacrificio: Cuando el Estado Organiza el Tributo</h3>
+                <p>
+                    A diferencia de una granja aislada o una aldea clandestina, los enterramientos rituales de alta montaña —como los documentados en el volcán <strong>Llullaillaco</strong> en el contexto de la <em>capacocha</em> inca— prueban que el sacrificio no es patrimonio exclusivo de la marginalidad o la locura. Cuando una estructura política y religiosa centralizada institucionaliza la ofrenda ante fenómenos extremos, el terror deja de ser un desvío: se convierte en liturgia oficial, pedagogía de obediencia y exhibición de poder.
+                </p>
+                <p>
+                    Los análisis de los cuerpos recuperados en Llullaillaco muestran además un detalle que conecta con el relato: las víctimas eran preparadas durante meses, alimentadas de forma especial y sedadas con chicha y coca antes del enterramiento. Es decir, incluso el sacrificio estatal más solemne recurría a la química para que el acto pareciera sereno. La sedación no es un adorno macabro; es una herramienta de gobierno. Un cuerpo que no se resiste permite que todos los presentes —sacerdotes, familia, comunidad— sostengan la ficción de que la ofrenda consiente. En Valdecerro, la copa caliente cumple exactamente esa función: convierte un asesinato en una ceremonia que nadie tiene que mirar de frente.
+                </p>
+
+                <h3>Qué Tienen en Común Estos Expedientes</h3>
+                <p>
+                    Si se alinean los casos, el patrón se repite con una regularidad que debería inquietarnos. Primero, una desgracia que no se puede controlar: enfermedad, epidemia, pérdida de ganado, un invierno que no cede. Segundo, un repertorio de creencias disponible que ofrece un culpable y un procedimiento. Tercero, una víctima cuya desaparición no rompe la red social del grupo, o cuya transformación permite tratarla como extraña. Y cuarto, una puesta en escena —hoguera, exhumación, procesión a la montaña— que reparte la responsabilidad entre todos los presentes para que nadie la cargue solo.
+                </p>
+                <p>
+                    Por eso el horror de «El Diezmo de la Nieve» no depende de que creamos en la magia del pueblo. Depende de reconocer la mecánica. Cambia la hoguera por un linchamiento digital, el forastero por el chivo expiatorio de turno y la copa sedante por cualquier relato que nos adormezca la conciencia, y el mecanismo sigue funcionando. La nieve, en el fondo, es lo de menos: lo que exige el diezmo no es el invierno, es nuestra necesidad de que la desgracia tenga un precio y alguien lo pague.
+                </p>
+
+                <h2>5. La Frontera Jurídica: Creencia Sincera vs. Exculpación</h2>
+                <p>
+                    Desde la perspectiva del Derecho Penal, estos expedientes ponen a prueba una tensión incómoda. ¿Sirve una convicción religiosa o folclórica profunda para anular la responsabilidad? En la tradición jurídica moderna, la respuesta tiende a ser negativa en los delitos contra la vida: el ordenamiento no puede delegar la definición del bien y del mal en el credo privado de cada ciudadano.
+                </p>
+                <p>
+                    Sin embargo, la creencia sí obliga a afinar el diagnóstico forense. Los tribunales deben distinguir entre el homicidio utilitario disfrazado de rito, el fanatismo coercitivo que manipula a terceros y los cuadros de delirio sistematizado donde el juicio de realidad está quebrado. En todos esos escenarios, el error analítico más grave es creer que la modernidad tecnológica ha extinguido el impulso sacrificial; solo ha cambiado sus coartadas.
+                </p>
+
+                <!-- BIBLIOGRAFÍA -->
+                <div class="mt-14 pt-8 border-t border-spectral/30">
+                    <h3 class="font-cinzel text-lg sm:text-xl font-bold text-bone mb-6 uppercase tracking-wider">6. Lecturas y Referencias</h3>
+                    <ul class="biblio-list font-mono space-y-3">
+                        <li>Barber, P. (1988). <em>Vampires, Burial, and Death: Folklore and Reality</em>. New Haven: Yale University Press.</li>
+                        <li>Bourke, A. (1999). <em>The Burning of Bridget Cleary: A True Story</em>. London: Pimlico.</li>
+                        <li>Douglas, M. (1966). <em>Purity and Danger: An Analysis of Concepts of Pollution and Taboo</em>. London: Routledge.</li>
+                        <li>Frazer, J. G. (1922). <em>The Golden Bough: A Study in Magic and Religion</em>. London: Macmillan.</li>
+                        <li>Girard, R. (1972). <em>La violence et le sacré</em>. Paris: Grasset.</li>
+                        <li>Kriebel, D. W. (2007). <em>Powwowing Among the Pennsylvania Dutch</em>. University Park: Penn State University Press.</li>
+                        <li>Reinhard, J., &amp; Ceruti, M. C. (2010). <em>Inca Rituals and Sacred Mountains</em>. Los Angeles: Cotsen Institute of Archaeology.</li>
+                        <li>Wilson, S. (2000). <em>The Magical Universe: Everyday Ritual and Magic in Pre-Modern Europe</em>. London: Hambledon.</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Navegación inferior -->
+            <div class="mt-14 pt-8 border-t border-spectral/20 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <a href="expedientes.html" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-slateCard border border-spectral/30 text-bone font-cinzel text-xs uppercase tracking-wider text-center hover:border-electric hover:text-electric transition-all">
+                    ← Volver al Archivo de Expedientes
+                </a>
+                <a href="expediente-06.html" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-gradient-to-r from-spectral to-electric text-abyss font-cinzel font-bold text-xs uppercase tracking-wider text-center hover:brightness-110 transition-all shadow-spectral">
+                    Ver Expediente Anterior (EXP-06) →
+                </a>
+            </div>
+
+        </article>
+    </main>
+
+    <!-- =====================================================================
+         3. FOOTER
+         ===================================================================== -->
+    <footer class="relative z-10 bg-abyss border-t border-spectral/15 py-12 sm:py-14">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="font-playfair italic text-base sm:text-xl text-bone/95 max-w-2xl mx-auto mb-8 leading-relaxed">
+                «Feliz Navidad, nocturnos... Y que tengáis dulces sueños, si es que os atrevéis a cerrar los ojos.»
+            </p>
+
+            <nav class="flex flex-wrap items-center justify-center gap-x-5 sm:gap-x-7 gap-y-3 text-xs font-cinzel tracking-widest uppercase text-silverMuted mb-8" aria-label="Enlaces del pie de página">
+                <a href="index.html" class="hover:text-electric transition-colors">Inicio</a>
+                <a href="episodios.html" class="hover:text-electric transition-colors">Episodios</a>
+                <a href="expedientes.html" class="text-electric">Expedientes</a>
+                <a href="voces.html" class="hover:text-spectral transition-colors">Voces</a>
+                <a href="contacto.html" class="hover:text-spectral transition-colors">Contacto</a>
+                <span class="text-spectral/30 hidden sm:inline">|</span>
+                <a href="https://go.ivoox.com/sq/3253800" target="_blank" rel="noopener noreferrer" class="hover:text-electric transition-colors">iVoox ↗</a>
+                <a href="https://open.spotify.com/show/0glqiLXPCzLO9HqSoz14Kx?si=0c21705f3d594815" target="_blank" rel="noopener noreferrer" class="hover:text-electric transition-colors">Spotify ↗</a>
+            </nav>
+
+            <p class="text-xs text-silverMuted/60">
+                © 2026–2027 El Peregrino de la Medianoche.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+
+        const atmoCanvas = document.getElementById('atmosphereCanvas');
+        const atmoCtx = atmoCanvas.getContext('2d');
+        let raindrops = [];
+        let motes = [];
+
+        function initAtmosphere() {
+            atmoCanvas.width = window.innerWidth;
+            atmoCanvas.height = window.innerHeight;
+
+            raindrops = Array.from({ length: 40 }, () => ({
+                x: Math.random() * atmoCanvas.width,
+                y: Math.random() * atmoCanvas.height,
+                len: Math.random() * 12 + 6,
+                speed: Math.random() * 3.5 + 3,
+                opacity: Math.random() * 0.15 + 0.04
+            }));
+
+            motes = Array.from({ length: 20 }, () => ({
+                x: Math.random() * atmoCanvas.width,
+                y: Math.random() * atmoCanvas.height,
+                r: Math.random() * 1.5 + 0.4,
+                vx: (Math.random() - 0.5) * 0.18,
+                vy: -Math.random() * 0.2 - 0.04,
+                alpha: Math.random() * 0.35 + 0.1
+            }));
+        }
+
+        function renderAtmosphere() {
+            atmoCtx.clearRect(0, 0, atmoCanvas.width, atmoCanvas.height);
+
+            atmoCtx.lineWidth = 1;
+            raindrops.forEach(drop => {
+                atmoCtx.beginPath();
+                atmoCtx.strokeStyle = `rgba(103, 232, 249, ${drop.opacity})`;
+                atmoCtx.moveTo(drop.x, drop.y);
+                atmoCtx.lineTo(drop.x - 1.2, drop.y + drop.len);
+                atmoCtx.stroke();
+
+                drop.y += drop.speed;
+                drop.x -= 0.5;
+                if (drop.y > atmoCanvas.height) {
+                    drop.y = -drop.len;
+                    drop.x = Math.random() * atmoCanvas.width;
+                }
+            });
+
+            motes.forEach(m => {
+                atmoCtx.beginPath();
+                atmoCtx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
+                atmoCtx.fillStyle = `rgba(56, 189, 248, ${m.alpha})`;
+                atmoCtx.fill();
+
+                m.x += m.vx;
+                m.y += m.vy;
+                if (m.y < 0) m.y = atmoCanvas.height;
+                if (m.x < 0) m.x = atmoCanvas.width;
+                if (m.x > atmoCanvas.width) m.x = 0;
+            });
+
+            requestAnimationFrame(renderAtmosphere);
+        }
+
+        window.addEventListener('resize', initAtmosphere);
+
+        window.onload = function() {
+            initAtmosphere();
+            renderAtmosphere();
+        };
+    </script>
+</body>
+</html>

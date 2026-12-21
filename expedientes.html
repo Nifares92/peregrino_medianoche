@@ -201,7 +201,7 @@
                     EL ARCHIVO DE EXPEDIENTES
                 </h1>
 
-                <p class="font-playfair italic text-sm sm:text-xl text-silverMuted max-w-3xl mx-auto leading-relaxed mb-8 px-2">
+                <p id="expedientesIntro" class="font-playfair italic text-sm sm:text-xl text-silverMuted max-w-3xl mx-auto leading-relaxed mb-8 px-2">
                     «Cada miércoles a medianoche se rompe un nuevo sello. Los expedientes de los Capítulos 1 a 6 ya han salido de las sombras; el resto permanece bajo custodia.»
                 </p>
 
@@ -214,11 +214,11 @@
 
                 <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-3xl mx-auto mt-8 text-left">
                     <div class="rounded-xl bg-midnight/90 border border-electric/40 p-3.5 shadow-spectral">
-                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-electric">6 de 12</span>
+                        <span id="statDesclasificados" class="block font-cinzel text-lg sm:text-xl font-bold text-electric">6 de 13</span>
                         <span class="text-[11px] text-bone uppercase tracking-wider">Desclasificados</span>
                     </div>
                     <div class="rounded-xl bg-midnight/85 border border-spectral/20 p-3.5">
-                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-silverMuted">6</span>
+                        <span id="statSellados" class="block font-cinzel text-lg sm:text-xl font-bold text-silverMuted">7</span>
                         <span class="text-[11px] text-silverMuted uppercase tracking-wider">Sellados / Próximos</span>
                     </div>
                     <div class="rounded-xl bg-midnight/85 border border-spectral/20 p-3.5">
@@ -226,7 +226,7 @@
                         <span class="text-[11px] text-silverMuted uppercase tracking-wider">Serafín</span>
                     </div>
                     <div class="rounded-xl bg-midnight/85 border border-spectral/20 p-3.5">
-                        <span class="block font-cinzel text-lg sm:text-xl font-bold text-spectral">24 DIC 2026</span>
+                        <span id="statProximaApertura" class="block font-cinzel text-lg sm:text-xl font-bold text-spectral">24 DIC 2026</span>
                         <span class="text-[11px] text-silverMuted uppercase tracking-wider">Próxima Apertura</span>
                     </div>
                 </div>
@@ -241,18 +241,18 @@
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                     <div id="statusFilters" class="flex flex-wrap items-center gap-2.5" role="tablist" aria-label="Filtrar expedientes por estado">
                         <button type="button" data-filter="all" class="filter-btn active px-4 py-2 rounded-xl text-xs font-cinzel tracking-wider uppercase bg-gradient-to-r from-spectral to-electric text-abyss font-bold shadow-spectral transition-all">
-                            Todos (12)
+                            Todos (13)
                         </button>
                         <button type="button" data-filter="unlocked" class="filter-btn px-4 py-2 rounded-xl text-xs font-cinzel tracking-wider uppercase bg-slateCard border border-spectral/25 text-silverMuted hover:text-electric hover:border-electric/50 transition-all">
                             Desclasificados (6)
                         </button>
                         <button type="button" data-filter="locked" class="filter-btn px-4 py-2 rounded-xl text-xs font-cinzel tracking-wider uppercase bg-slateCard border border-spectral/25 text-silverMuted hover:text-electric hover:border-electric/50 transition-all">
-                            Clasificados / Próximos (6)
+                            Clasificados / Próximos (7)
                         </button>
                     </div>
 
                     <div class="text-xs font-cinzel tracking-widest uppercase text-silverMuted">
-                        <span id="resultsCount">6 de 12 Expedientes Desclasificados</span>
+                        <span id="resultsCount">6 de 13 Expedientes Desclasificados</span>
                     </div>
                 </div>
             </div>
@@ -299,74 +299,9 @@
     <!-- =====================================================================
          JAVASCRIPT
          ===================================================================== -->
+    <script src="datos.js"></script>
     <script>
-        const UNLOCKED_DOSSIERS = [
-            {
-                id: 'EXP-06',
-                chapter: 'CAPÍTULO 6',
-                releaseDate: '16 Dic 2026',
-                category: 'Neuropsiquiatría de la Identidad y Óptica Perceptiva',
-                title: 'El Doble, Fracturas de la Identidad y el Caso de Madame M.',
-                summary: 'Síndrome de Capgras, autoscopia especular, el efecto Troxler, la dramatización de «El Reflejo Ajeno» y el caso clínico fundacional de Madame M. en París (1923).',
-                detailUrl: 'expediente-06.html'
-            },
-            {
-                id: 'EXP-05',
-                chapter: 'CAPÍTULO 5',
-                releaseDate: '09 Dic 2026',
-                category: 'En el Desván, Phrogging y Crónica Negra',
-                title: 'En el Desván, Huéspedes en la Oscuridad y el Caso de Theodore Coneys',
-                summary: 'Criminología del phrogging, invasión del territorio doméstico, la dramatización de «Entre Tabiques» y el escalofriante caso real de Theodore Coneys en Denver (1941–1942).',
-                detailUrl: 'expediente-05.html'
-            },
-            {
-                id: 'EXP-04',
-                chapter: 'CAPÍTULO 4',
-                releaseDate: '02 Dic 2026',
-                category: 'Zona Ciega, Atención y Crónica Negra',
-                title: 'Zona Ciega: El Ángulo Muerto y la Sombra de BTK',
-                summary: 'Ceguera por desatención, visión en túnel, maniobras de señuelo y el expediente criminal de Dennis Rader (BTK) en Wichita, junto a sus espejos en la literatura y el cine.',
-                detailUrl: 'expediente-04.html'
-            },
-            {
-                id: 'EXP-03',
-                chapter: 'CAPÍTULO 3',
-                releaseDate: '25 Nov 2026',
-                category: 'Muerte Prematura, Catalepsia y Crónica Negra',
-                title: 'Muerte Prematura, Ecos bajo Tierra y el Caso de Octavia Smith Hatcher',
-                summary: 'El miedo ancestral a ser dado por muerto o sepultado con vida, la catalepsia, el síndrome de Lázaro, los ataúdes de seguridad y el caso real de Octavia Smith Hatcher en Pikeville (1891).',
-                detailUrl: 'expediente-03.html'
-            },
-            {
-                id: 'EXP-02',
-                chapter: 'CAPÍTULO 2',
-                releaseDate: '18 Nov 2026 · 23 min',
-                category: 'Alucinaciones, Culpa y Crónica Negra',
-                title: 'Alucinaciones, Sombras del Remordimiento y el Caso del Mignonette',
-                summary: 'El peso de la culpa y el remordimiento extremo desdibujan los límites entre lo real y lo imaginado, materializándose en presencias, susurros y el escalofriante caso real del naufragio del Mignonette en 1884.',
-                detailUrl: 'expediente-02.html'
-            },
-            {
-                id: 'EXP-01',
-                chapter: 'CAPÍTULO 1',
-                releaseDate: '11 Nov 2026 · 29 min',
-                category: 'Parasomnias y Neurobiología Onírica',
-                title: 'Pesadillas, Sombras de la vigilia y Muerte súbita nocturna',
-                summary: 'Cuando la mente despierta antes que el cuerpo y las alucinaciones hipnagógicas proyectan sombras sobre el pecho, junto al enigma médico del Síndrome de Muerte Súbita Inexplicada Nocturna (Bangungut).',
-                detailUrl: 'expediente-01.html'
-            }
-        ];
-
-        const LOCKED_DOSSIERS = [
-            { id: 'EXP-NAV', chapter: 'ESPECIAL NAVIDAD', unlockDate: 'Jue, 24 Dic 2026' },
-            { id: 'EXP-07', chapter: 'CAPÍTULO 7', unlockDate: 'Mié, 13 Ene 2027' },
-            { id: 'EXP-08', chapter: 'CAPÍTULO 8', unlockDate: 'Mié, 20 Ene 2027' },
-            { id: 'EXP-09A', chapter: 'CAPÍTULO 9 · 1ª PARTE', unlockDate: 'Mié, 27 Ene 2027' },
-            { id: 'EXP-09B', chapter: 'CAPÍTULO 9 · 2ª PARTE', unlockDate: 'Mié, 3 Feb 2027' },
-            { id: 'EXP-10', chapter: 'CAPÍTULO 10', unlockDate: 'Mié, 10 Feb 2027' },
-            { id: 'EXP-11', chapter: 'CAPÍTULO 11', unlockDate: 'Mié, 17 Feb 2027' }
-        ];
-
+        const esc = PEREGRINO.escaparHTML;
         const dossiersGrid = document.getElementById('dossiersGrid');
         const resultsCount = document.getElementById('resultsCount');
         const filterBtns = document.querySelectorAll('.filter-btn');
@@ -376,13 +311,13 @@
             return `
                 <article class="noir-card-unlocked rounded-2xl p-6 flex flex-col justify-between relative overflow-hidden group">
                     <span class="absolute -top-2 right-3 font-cinzel text-4xl font-extrabold text-electric/15 group-hover:text-electric/25 transition-colors select-none">
-                        ${item.id}
+                        ${esc(item.expediente)}
                     </span>
 
                     <div>
                         <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
                             <span class="px-2.5 py-1 rounded forensic-stamp font-cinzel text-[10px] tracking-widest text-electric uppercase font-semibold">
-                                ${item.id} // ${item.chapter}
+                                ${esc(item.expediente)} // ${esc(item.etiqueta)}
                             </span>
                             <span class="px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-emerald-500/15 text-emerald-300 border border-emerald-400/35 flex items-center gap-1.5">
                                 <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
@@ -391,24 +326,24 @@
                         </div>
 
                         <span class="block text-[11px] font-cinzel tracking-[0.18em] text-spectral uppercase mb-1.5">
-                            ${item.category}
+                            ${esc(item.categoriaExpediente)}
                         </span>
 
                         <h3 class="font-cinzel text-lg sm:text-xl font-bold text-bone leading-snug mb-3 group-hover:text-white transition-colors">
-                            ${item.title}
+                            ${esc(item.titulo)}
                         </h3>
 
                         <p class="text-silverMuted text-sm leading-relaxed mb-5">
-                            ${item.summary}
+                            ${esc(item.resumenExpediente)}
                         </p>
                     </div>
 
                     <div class="pt-4 border-t border-spectral/20">
                         <div class="flex items-center justify-between text-[11px] text-silverMuted/90 font-mono mb-4">
-                            <span>📅 Publicado: ${item.releaseDate}</span>
+                            <span>📅 Publicado: ${esc(PEREGRINO.formatearFechaCorta(item.fechaEstreno))}</span>
                         </div>
 
-                        <a href="${item.detailUrl}" class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-spectral to-electric text-abyss font-cinzel font-bold text-xs tracking-[0.14em] uppercase shadow-spectral hover:brightness-110 transition-all flex items-center justify-center gap-2">
+                        <a href="${esc(item.expedienteUrl)}" class="w-full py-3 px-4 rounded-xl bg-gradient-to-r from-spectral to-electric text-abyss font-cinzel font-bold text-xs tracking-[0.14em] uppercase shadow-spectral hover:brightness-110 transition-all flex items-center justify-center gap-2">
                             <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
                             </svg>
@@ -446,7 +381,7 @@
                         </div>
 
                         <span class="font-cinzel text-[11px] tracking-[0.22em] text-spectral/85 uppercase mb-1">
-                            ${item.id} · ${item.chapter}
+                            ${esc(item.expediente)} · ${esc(item.etiqueta)}
                         </span>
 
                         <div class="px-3.5 py-1 rounded locked-stamp font-cinzel font-bold text-xs tracking-[0.2em] text-bone/90 uppercase mb-2.5">
@@ -454,25 +389,51 @@
                         </div>
 
                         <p class="text-xs font-mono text-silverMuted/85">
-                            Desclasificación: <span class="text-electric/90">${item.unlockDate}</span>
+                            Desclasificación: <span class="text-electric/90">${esc(PEREGRINO.formatearFechaConDia(item.fechaEstreno))}</span>
                         </p>
                     </div>
                 </article>
             `;
         }
 
+        function actualizarCabeceraExpedientes(desclasificados, sellados) {
+            const total = PEREGRINO.episodios.length;
+            const intro = document.getElementById('expedientesIntro');
+            if (intro) {
+                intro.textContent = '«Cada estreno rompe un nuevo sello. Los expedientes de las ' + desclasificados.length + ' primeras entregas ya han salido de las sombras; el resto permanece bajo custodia.»';
+            }
+            const statDesclasificados = document.getElementById('statDesclasificados');
+            const statSellados = document.getElementById('statSellados');
+            const statApertura = document.getElementById('statProximaApertura');
+            if (statDesclasificados) statDesclasificados.textContent = desclasificados.length + ' de ' + total;
+            if (statSellados) statSellados.textContent = sellados.length;
+            const siguiente = PEREGRINO.siguienteEstreno();
+            if (siguiente && statApertura) {
+                statApertura.textContent = PEREGRINO.formatearFechaCorta(siguiente.fechaEstreno).toUpperCase();
+            }
+            filterBtns.forEach(btn => {
+                const filtro = btn.getAttribute('data-filter');
+                if (filtro === 'all') btn.textContent = 'Todos (' + total + ')';
+                if (filtro === 'unlocked') btn.textContent = 'Desclasificados (' + desclasificados.length + ')';
+                if (filtro === 'locked') btn.textContent = 'Clasificados / Próximos (' + sellados.length + ')';
+            });
+        }
+
         function renderDossiersGrid() {
+            const desclasificados = PEREGRINO.publicados();
+            const sellados = PEREGRINO.proximos();
+            actualizarCabeceraExpedientes(desclasificados, sellados);
             let html = '';
             if (currentFilter === 'all') {
-                html += UNLOCKED_DOSSIERS.map(buildUnlockedCardHTML).join('');
-                html += LOCKED_DOSSIERS.map(buildLockedCardHTML).join('');
-                resultsCount.textContent = '6 Desclasificados · 7 Sellados';
+                html += desclasificados.map(buildUnlockedCardHTML).join('');
+                html += sellados.map(buildLockedCardHTML).join('');
+                resultsCount.textContent = desclasificados.length + ' Desclasificados · ' + sellados.length + ' Sellados';
             } else if (currentFilter === 'unlocked') {
-                html += UNLOCKED_DOSSIERS.map(buildUnlockedCardHTML).join('');
-                resultsCount.textContent = 'Mostrando 6 expedientes desclasificados';
+                html += desclasificados.map(buildUnlockedCardHTML).join('');
+                resultsCount.textContent = 'Mostrando ' + desclasificados.length + ' expedientes desclasificados';
             } else if (currentFilter === 'locked') {
-                html += LOCKED_DOSSIERS.map(buildLockedCardHTML).join('');
-                resultsCount.textContent = 'Mostrando 7 expedientes clasificados pendientes de emisión';
+                html += sellados.map(buildLockedCardHTML).join('');
+                resultsCount.textContent = 'Mostrando ' + sellados.length + ' expedientes clasificados pendientes de emisión';
             }
             dossiersGrid.innerHTML = html;
         }
