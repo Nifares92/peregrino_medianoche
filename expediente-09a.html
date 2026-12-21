@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expediente EXP-09A: Culpa Heredada, Sombras del Pasado y Doce Sonrisas | El Peregrino de la Medianoche</title>
+    <meta name="description" content="Primera parte del expediente del Capítulo 9: culpa heredada, memoria familiar y el relato «Doce sonrisas», con la explicación y el caso real reservados para la segunda entrega.">
+    <!-- Favicon -->
+    <link rel="icon" type="image/jpeg" href="logo.jpg">
+    <link rel="shortcut icon" type="image/jpeg" href="logo.jpg">
+    <link rel="apple-touch-icon" href="logo.jpg">
+    <!-- Google Fonts: Cinzel, Playfair Display e Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400;1,600&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        abyss: '#030508',
+                        midnight: '#091320',
+                        slateCard: '#0e1929',
+                        spectral: '#38bdf8',
+                        electric: '#67e8f9',
+                        bone: '#e2e8f0',
+                        silverMuted: '#94a3b8'
+                    },
+                    fontFamily: {
+                        cinzel: ['Cinzel', 'serif'],
+                        playfair: ['Playfair Display', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'spectral': '0 0 28px -6px rgba(56, 189, 248, 0.28)',
+                        'spectral-strong': '0 0 38px rgba(103, 232, 249, 0.38)',
+                        'card-dark': '0 22px 45px -15px rgba(0, 0, 0, 0.92)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #030508;
+            color: #e2e8f0;
+            overflow-x: hidden;
+        }
+
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #030508;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #16253b;
+            border-radius: 4px;
+            border: 1px solid rgba(56, 189, 248, 0.25);
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #38bdf8;
+        }
+
+        .silver-metallic {
+            background: linear-gradient(180deg, #ffffff 0%, #dbeafe 48%, #7dd3fc 82%, #475569 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.95));
+        }
+
+        @keyframes fogDrift {
+            0% { transform: translate3d(-4%, 0, 0) scale(1); opacity: 0.22; }
+            50% { transform: translate3d(4%, -2%, 0) scale(1.06); opacity: 0.38; }
+            100% { transform: translate3d(-4%, 0, 0) scale(1); opacity: 0.22; }
+        }
+        .fog-layer {
+            animation: fogDrift 24s ease-in-out infinite;
+            background: radial-gradient(ellipse at 50% 25%, rgba(56, 189, 248, 0.11) 0%, rgba(9, 19, 32, 0) 70%);
+        }
+
+        .forensic-stamp {
+            border: 1px solid rgba(56, 189, 248, 0.32);
+            background: repeating-linear-gradient(
+                -45deg,
+                rgba(56, 189, 248, 0.05),
+                rgba(56, 189, 248, 0.05) 4px,
+                transparent 4px,
+                transparent 8px
+            );
+        }
+
+        /* Estilo tipográfico de blog forense adaptado a móviles */
+        .blog-content p {
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+            font-size: 1rem;
+            color: #cbd5e1;
+        }
+        @media (min-width: 640px) {
+            .blog-content p {
+                font-size: 1.05rem;
+            }
+        }
+        .blog-content h2 {
+            font-family: 'Cinzel', serif;
+            color: #f8fafc;
+            font-weight: 700;
+            font-size: 1.35rem;
+            margin-top: 2.5rem;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid rgba(56, 189, 248, 0.25);
+            padding-bottom: 0.4rem;
+        }
+        @media (min-width: 640px) {
+            .blog-content h2 {
+                font-size: 1.75rem;
+                margin-top: 3rem;
+                margin-bottom: 1.25rem;
+            }
+        }
+        .blog-content h3 {
+            font-family: 'Cinzel', serif;
+            color: #67e8f9;
+            font-weight: 600;
+            font-size: 1.15rem;
+            margin-top: 2rem;
+            margin-bottom: 0.6rem;
+        }
+        @media (min-width: 640px) {
+            .blog-content h3 {
+                font-size: 1.3rem;
+                margin-top: 2.25rem;
+            }
+        }
+        .blog-content blockquote {
+            border-left: 3px solid #38bdf8;
+            padding-left: 1rem;
+            margin: 1.75rem 0;
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            color: #e2e8f0;
+            background: rgba(14, 25, 41, 0.6);
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+            padding-right: 1rem;
+            border-radius: 0 0.75rem 0.75rem 0;
+        }
+        @media (min-width: 640px) {
+            .blog-content blockquote {
+                padding-left: 1.25rem;
+                padding-top: 1.25rem;
+                padding-bottom: 1.25rem;
+            }
+        }
+        .blog-content ul {
+            list-style-type: disc;
+            padding-left: 1.25rem;
+            margin-bottom: 1.5rem;
+            color: #cbd5e1;
+        }
+        .blog-content li {
+            margin-bottom: 0.75rem;
+            line-height: 1.7;
+        }
+        .biblio-list li {
+            margin-bottom: 0.85rem;
+            padding-left: 1.2rem;
+            text-indent: -1.2rem;
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+        @media (min-width: 640px) {
+            .biblio-list li {
+                padding-left: 1.5rem;
+                text-indent: -1.5rem;
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-spectral/30 selection:text-electric">
+
+    <!-- Lienzo atmosférico -->
+    <canvas id="atmosphereCanvas" class="fixed inset-0 pointer-events-none z-0 opacity-65"></canvas>
+
+    <!-- =====================================================================
+         1. BARRA DE NAVEGACIÓN SUPERIOR (Responsiva)
+         ===================================================================== -->
+    <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-abyss/90 backdrop-blur-md border-b border-spectral/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center gap-3 group focus:outline-none">
+                    <div class="relative w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-midnight border border-spectral/40 overflow-hidden flex items-center justify-center shadow-spectral group-hover:border-electric transition-colors shrink-0">
+                        <img src="logo.jpg" alt="Logo El Peregrino de la Medianoche" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-cinzel font-bold text-xs sm:text-base tracking-[0.14em] sm:tracking-[0.16em] text-bone group-hover:text-white transition-colors">
+                            EL PEREGRINO
+                        </span>
+                        <span class="font-cinzel text-[9px] sm:text-xs tracking-[0.2em] sm:tracking-[0.26em] text-spectral uppercase">
+                            DE LA MEDIANOCHE
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Navegación Escritorio -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-silverMuted" aria-label="Navegación principal">
+                    <a href="index.html" class="hover:text-spectral transition-colors">Inicio</a>
+                    <a href="episodios.html" class="hover:text-spectral transition-colors">Episodios</a>
+                    <a href="expedientes.html" aria-current="page" class="text-electric font-semibold relative py-1 after:content-[''] after:absolute after:bottom-0 after:inset-x-0 after:h-0.5 after:bg-electric after:rounded-full">Expedientes</a>
+                    <a href="voces.html" class="hover:text-spectral transition-colors">Voces</a>
+                    <a href="contacto.html" class="hover:text-spectral transition-colors">Nocturnos</a>
+                </nav>
+
+                <!-- Botones y Menú Hamburguesa Móvil -->
+                <div class="flex items-center gap-3">
+                    <a href="expedientes.html" class="hidden sm:inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-slateCard/90 border border-spectral/30 text-silverMuted hover:text-electric hover:border-electric/60 text-xs font-cinzel tracking-wider uppercase transition-all">
+                        <span>← Volver</span>
+                    </a>
+                    <button id="mobileMenuBtn" type="button" aria-expanded="false" aria-label="Abrir menú de navegación" class="lg:hidden p-2.5 rounded-xl bg-slateCard border border-spectral/25 text-bone hover:text-electric focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Panel Desplegable Móvil -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-midnight/95 backdrop-blur-lg border-b border-spectral/20 px-4 pt-3 pb-6 space-y-2.5 shadow-2xl">
+            <a href="index.html" class="block py-2.5 px-3 rounded-lg text-sm text-bone hover:bg-slateCard hover:text-electric transition-colors">Inicio</a>
+            <a href="episodios.html" class="block py-2.5 px-3 rounded-lg text-sm text-bone hover:bg-slateCard hover:text-electric transition-colors">Episodios</a>
+            <a href="expedientes.html" aria-current="page" class="block py-2.5 px-3 rounded-lg bg-spectral/10 text-electric font-medium text-sm">Expedientes</a>
+            <a href="voces.html" class="block py-2.5 px-3 rounded-lg text-sm text-bone hover:bg-slateCard hover:text-electric transition-colors">Voces</a>
+            <a href="contacto.html" class="block py-2.5 px-3 rounded-lg text-sm text-bone hover:bg-slateCard hover:text-electric transition-colors">Nocturnos</a>
+            <div class="pt-2 border-t border-spectral/20">
+                <a href="expedientes.html" class="block py-2 px-3 text-xs font-cinzel tracking-wider text-spectral uppercase">← Volver al Archivo de Expedientes</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         2. CABECERA DEL ARTÍCULO (EXPEDIENTE 09A)
+         ===================================================================== -->
+    <main class="relative z-10 pt-28 sm:pt-36 pb-20 px-4 sm:px-6 lg:px-8">
+        <article class="max-w-4xl mx-auto">
+            
+            <div class="text-center mb-8 sm:mb-12">
+                <div class="inline-flex items-center gap-2 px-3 sm:px-4 py-1.5 rounded-full forensic-stamp text-electric text-[10px] sm:text-xs font-cinzel tracking-[0.2em] sm:tracking-[0.24em] uppercase mb-5 shadow-spectral text-center">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
+                    <span>EXP-09A // CAPÍTULO 9 · PRIMERA PARTE · DESCLASIFICADO</span>
+                </div>
+
+                <h1 class="font-cinzel font-extrabold text-2xl sm:text-4xl md:text-5xl tracking-[0.04em] sm:tracking-[0.06em] leading-tight silver-metallic mb-5">
+                    Culpa Heredada, Sombras del Pasado y Doce Sonrisas
+                </h1>
+
+                <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-4 text-[11px] sm:text-xs font-mono text-silverMuted">
+                    <span>Investigación: Serafín</span>
+                    <span class="hidden sm:inline">•</span>
+                    <span>Lectura: 9 min</span>
+                    <span class="hidden sm:inline">•</span>
+                    <span>Memoria Familiar, Culpa Heredada y Terror de Intrusión</span>
+                </div>
+            </div>
+
+            <!-- Reproductor rápido adaptado -->
+            <div class="rounded-2xl bg-midnight/90 border border-spectral/30 p-4 sm:p-5 mb-10 sm:mb-12 shadow-card-dark flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="flex items-center gap-3 w-full sm:w-auto">
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-spectral/10 border border-spectral/30 flex items-center justify-center text-electric shrink-0">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-cinzel text-xs sm:text-sm font-bold text-bone">Emisión Sonora del Capítulo 9 · Primera Parte</h4>
+                        <p class="text-[11px] sm:text-xs text-silverMuted">Escucha la primera parte de «Doce sonrisas». Duración por confirmar.</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2 w-full sm:w-auto">
+                    <a href="https://go.ivoox.com/sq/3253800" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-initial px-4 py-2.5 rounded-xl bg-spectral text-abyss font-cinzel font-bold text-xs uppercase tracking-wider text-center hover:bg-electric transition-all shadow-spectral">
+                        iVoox ↗
+                    </a>
+                    <a href="https://open.spotify.com/show/0glqiLXPCzLO9HqSoz14Kx?si=0c21705f3d594815" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-initial px-4 py-2.5 rounded-xl bg-slateCard border border-electric/40 text-electric font-cinzel font-semibold text-xs uppercase tracking-wider text-center hover:bg-electric/15 transition-all">
+                        Spotify ↗
+                    </a>
+                </div>
+            </div>
+
+            <!-- CUERPO DEL EXPEDIENTE -->
+            <div class="blog-content space-y-6 sm:space-y-8">
+                
+                <h2>1. Introducción: Volver a la Casa que se Cerró</h2>
+                <p>
+                    Hay regresos que se hacen con una maleta y otros que se hacen contra la propia biografía. Volver a la casa familiar después de muchos años no es entrar en un edificio vacío: es pisar un lugar donde cada habitación conserva una versión de nosotros que ya no existe, y donde los muebles, las fotografías y hasta el olor de la humedad parecen saber cosas que la familia decidió no contar nunca en voz alta.
+                </p>
+                <p>
+                    El capítulo 9 de <em>El Peregrino de la Medianoche</em> se divide en dos entregas. Esta primera parte presenta el fenómeno que da título al episodio, la culpa heredada, y abre el relato <em>«Doce sonrisas»</em> hasta dejarlo en suspenso. La explicación y el caso real quedan reservados para la segunda parte, como ocurre en la propia emisión: primero se entra en la casa, y solo después se pregunta qué había dentro antes de que llegáramos.
+                </p>
+
+                <h2>2. El Fenómeno: Qué Significa Heredar una Culpa</h2>
+                <p>
+                    La expresión «culpa heredada» no describe una sentencia jurídica ni una maldición en sentido literal. Describe una experiencia psicológica reconocible: crecer dentro de una familia donde un hecho grave, una pérdida o una vergüenza nunca se nombraron del todo, y descubrir de adulto que aquel silencio organizó la infancia entera. Los hijos no heredan el hecho; heredan el clima que el hecho dejó en la casa, la manera de bajar la voz ante ciertos temas, la prohibición tácita de preguntar y la sensación difusa de estar pagando una deuda que nadie les explicó.
+                </p>
+                <p>
+                    Los psicoanalistas Nicolas Abraham y Maria Torok llamaron «fantasma transgeneracional» a ese secreto familiar no dicho que pasa a un descendiente sin que este conozca su origen, y «cripta» al lugar psíquico donde un duelo o una vergüenza quedan enterrados sin elaborarse. Es un modelo teórico, no una demostración empírica de un mecanismo único, pero su fuerza está en la imagen que propone: lo que no se puede decir no desaparece, se desplaza, y a veces regresa en forma de síntomas, repeticiones o miedos que parecen no tener dueño.
+                </p>
+                <p>
+                    La investigación sobre transmisión del trauma ha estudiado ese desplazamiento desde varios ángulos. Natan Kellermann propuso una visión integradora en la que intervienen la predisposición biológica, la historia individual, el sistema familiar y la situación social, sin reducir el fenómeno a una sola vía. En el terreno biológico, un estudio de Rachel Yehuda y colaboradores encontró en supervivientes del Holocausto y en sus hijos adultos alteraciones de metilación en el mismo sitio del gen <em>FKBP5</em>, relacionado con la regulación del estrés, aunque en direcciones opuestas y con muestras pequeñas. Conviene leerlo con prudencia: sugiere que el trauma parental puede dejar huellas medibles en la descendencia, no que los recuerdos ni las culpas se transmitan como un archivo cerrado.
+                </p>
+                <blockquote>
+                    «No heredamos los hechos de nuestros padres. Heredamos el silencio con el que aprendieron a convivir con ellos, y ese silencio, a veces, pesa más que la verdad.»
+                </blockquote>
+                <p>
+                    Por eso el terror de este capítulo no nace de una casa encantada al uso. Nace de una sospecha más íntima: que la historia familiar que nos contaron de niños era una versión editada, y que el capítulo suprimido sigue esperando en el lugar donde ocurrió.
+                </p>
+
+                <h2>3. El Relato: «Doce Sonrisas» (Primera Parte)</h2>
+                <p>
+                    Joan regresa una noche de lluvia torrencial a la casa familiar de Berges, un pueblo casi vacío que la familia abandonó cuando él y su hermana Ainoa tenían tres o cuatro años, tras la muerte de su padre. Busca unos días de desconexión lejos del trabajo y de la ciudad, y se instala, casi sin pensarlo, en la antigua habitación de sus padres. Desde el primer momento, la casa le devuelve algo que no esperaba: golpes sordos en la oscuridad, intermitentes, cada vez más cercanos, que no consigue atribuir a nada concreto.
+                </p>
+                <p>
+                    La llamada de Ainoa convierte la inquietud en amenaza. Cerca de la casa se encuentra el psiquiátrico «La Rosa de Oro», y esa misma noche la televisión anuncia la fuga de un interno conocido en el relato como el asesino «Sonrisa de Hielo»: once víctimas entre 1990 y 1994, una por cada signo del zodíaco salvo el último, con una firma atroz grabada en el rostro y en el pecho de cada cuerpo. Conviene subrayarlo con claridad: «Sonrisa de Hielo» y «La Rosa de Oro» pertenecen a la ficción del relato, no a un caso real documentado, y este expediente no los presenta como hechos.
+                </p>
+                <p>
+                    A partir de ahí, la primera parte se sostiene sobre una pregunta sencilla y terrible: si todo está cerrado, si no hay vecinos en quince kilómetros y si la única compañía de Joan es la voz de su hermana al otro lado del teléfono, ¿qué está golpeando dentro de la casa? El relato se detiene en ese umbral, con la noche todavía abierta y la segunda parte por llegar.
+                </p>
+
+                <h3>La Casa, el Teléfono y la Foto</h3>
+                <p>
+                    Tres elementos sostienen el miedo de esta entrega. La casa cerrada durante décadas funciona como la cripta de Abraham y Torok hecha arquitectura: un espacio donde lo no dicho quedó guardado con llave. El teléfono es el cordón que une a Joan con el mundo seguro, pero también el instrumento que le trae la noticia que convierte cada ruido en una amenaza. Y la fotografía enviada a Ainoa introduce un terror muy contemporáneo: ver en una imagen lo que el ojo, mirando directamente, no había sido capaz de distinguir.
+                </p>
+
+                <h2>4. La Sonrisa como Firma</h2>
+                <p>
+                    Pocas expresiones humanas resultan tan inquietantes cuando se fuerzan como la sonrisa. En la vida cotidiana señala cercanía y desarma; convertida en firma criminal, como ocurre en la ficción de «Doce sonrisas», se vuelve lo contrario: una mueca impuesta a otro rostro, una alegría falsa que no pertenece a quien la lleva. El zodíaco añade a esa firma una segunda capa, la del coleccionista que ordena el horror en una serie cerrada de doce, como si completar el círculo pudiera dar sentido a lo que no lo tiene.
+                </p>
+                <p>
+                    Esa obsesión por la serie y por la firma es también una forma de herencia oscura dentro del relato: alguien dejó una obra inacabada, y la casa de Joan parece encontrarse justo en el camino de quien pretende terminarla. Hasta dónde llega esa conexión, y qué parte del pasado familiar estaba realmente enterrada en Berges, es lo que la segunda parte deberá desvelar.
+                </p>
+
+                <h2>5. Lo que Queda Sellado Hasta la Segunda Parte</h2>
+                <p>
+                    Este expediente se cierra deliberadamente a medias, igual que la emisión. Quedan abiertas las preguntas que la primera parte ha sembrado: qué ocurrió realmente en la casa antes de que la familia la abandonara, por qué la madre de Joan y Ainoa reacciona con tanto miedo ante el regreso de su hijo, qué saben los hermanos de su propio padre y qué parte de lo que Joan recuerda de su infancia es memoria y qué parte es relato familiar repetido.
+                </p>
+                <p>
+                    La explicación del fenómeno y el caso real que lo acompaña se abrirán en el expediente de la segunda parte. Hasta entonces, nocturnos, conviene recordar la advertencia con la que se presenta este capítulo: la memoria es una sombra traicionera, capaz de ocultar tanto como de revelar, y no siempre sabemos de quiénes nos rodean tanto como creemos.
+                </p>
+
+                <!-- BIBLIOGRAFÍA -->
+                <div class="mt-14 pt-8 border-t border-spectral/30">
+                    <h3 class="font-cinzel text-lg sm:text-xl font-bold text-bone mb-6 uppercase tracking-wider">6. Bibliografía y Referencias</h3>
+                    <ul class="biblio-list font-mono space-y-3">
+                        <li>Abraham, N., &amp; Torok, M. (1994). <em>The Shell and the Kernel: Renewals of Psychoanalysis</em> (Vol. 1, N. T. Rand, Ed. y Trad.). Chicago: University of Chicago Press.</li>
+                        <li>Kellermann, N. P. F. (2001). Transmission of Holocaust trauma — An integrative view. <em>Psychiatry: Interpersonal and Biological Processes</em>, 64(3), 256-267.</li>
+                        <li>Yehuda, R., Daskalakis, N. P., Bierer, L. M., Bader, H. N., Klengel, T., Holsboer, F., &amp; Binder, E. B. (2016). Holocaust exposure induced intergenerational effects on FKBP5 methylation. <em>Biological Psychiatry</em>, 80(5), 372-380.</li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Navegación inferior adaptada -->
+            <div class="mt-14 pt-8 border-t border-spectral/20 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <a href="expedientes.html" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-slateCard border border-spectral/30 text-bone font-cinzel text-xs uppercase tracking-wider text-center hover:border-electric hover:text-electric transition-all">
+                    ← Volver al Archivo de Expedientes
+                </a>
+                <a href="expediente-08.html" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-gradient-to-r from-spectral to-electric text-abyss font-cinzel font-bold text-xs uppercase tracking-wider text-center hover:brightness-110 transition-all shadow-spectral">
+                    Ver Expediente Anterior (EXP-08) →
+                </a>
+            </div>
+
+        </article>
+    </main>
+
+    <!-- =====================================================================
+         3. FOOTER
+         ===================================================================== -->
+    <footer class="relative z-10 bg-abyss border-t border-spectral/15 py-12 sm:py-14">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="font-playfair italic text-base sm:text-xl text-bone/95 max-w-2xl mx-auto mb-8 leading-relaxed">
+                «Buenas noches, nocturnos... Y que tengáis dulces sueños, si es que os atrevéis a cerrar los ojos.»
+            </p>
+
+            <nav class="flex flex-wrap items-center justify-center gap-x-5 sm:gap-x-7 gap-y-3 text-xs font-cinzel tracking-widest uppercase text-silverMuted mb-8" aria-label="Enlaces del pie de página">
+                <a href="index.html" class="hover:text-electric transition-colors">Inicio</a>
+                <a href="episodios.html" class="hover:text-electric transition-colors">Episodios</a>
+                <a href="expedientes.html" class="text-electric">Expedientes</a>
+                <a href="voces.html" class="hover:text-electric transition-colors">Voces</a>
+                <a href="contacto.html" class="hover:text-electric transition-colors">Contacto</a>
+                <span class="text-spectral/30 hidden sm:inline">|</span>
+                <a href="https://go.ivoox.com/sq/3253800" target="_blank" rel="noopener noreferrer" class="hover:text-electric transition-colors">iVoox ↗</a>
+                <a href="https://open.spotify.com/show/0glqiLXPCzLO9HqSoz14Kx" target="_blank" rel="noopener noreferrer" class="hover:text-electric transition-colors">Spotify ↗</a>
+            </nav>
+
+            <p class="text-xs text-silverMuted/60">
+                © 2026–2027 El Peregrino de la Medianoche.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Script de atmósfera nocturna y menú móvil -->
+    <script>
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+
+        const atmoCanvas = document.getElementById('atmosphereCanvas');
+        const atmoCtx = atmoCanvas.getContext('2d');
+        let raindrops = [];
+        let motes = [];
+
+        function initAtmosphere() {
+            atmoCanvas.width = window.innerWidth;
+            atmoCanvas.height = window.innerHeight;
+
+            raindrops = Array.from({ length: 40 }, () => ({
+                x: Math.random() * atmoCanvas.width,
+                y: Math.random() * atmoCanvas.height,
+                len: Math.random() * 12 + 6,
+                speed: Math.random() * 3.5 + 3,
+                opacity: Math.random() * 0.15 + 0.04
+            }));
+
+            motes = Array.from({ length: 20 }, () => ({
+                x: Math.random() * atmoCanvas.width,
+                y: Math.random() * atmoCanvas.height,
+                r: Math.random() * 1.5 + 0.4,
+                vx: (Math.random() - 0.5) * 0.18,
+                vy: -Math.random() * 0.2 - 0.04,
+                alpha: Math.random() * 0.35 + 0.1
+            }));
+        }
+
+        function renderAtmosphere() {
+            atmoCtx.clearRect(0, 0, atmoCanvas.width, atmoCanvas.height);
+
+            atmoCtx.lineWidth = 1;
+            raindrops.forEach(drop => {
+                atmoCtx.beginPath();
+                atmoCtx.strokeStyle = `rgba(103, 232, 249, ${drop.opacity})`;
+                atmoCtx.moveTo(drop.x, drop.y);
+                atmoCtx.lineTo(drop.x - 1.2, drop.y + drop.len);
+                atmoCtx.stroke();
+
+                drop.y += drop.speed;
+                drop.x -= 0.5;
+                if (drop.y > atmoCanvas.height) {
+                    drop.y = -drop.len;
+                    drop.x = Math.random() * atmoCanvas.width;
+                }
+            });
+
+            motes.forEach(m => {
+                atmoCtx.beginPath();
+                atmoCtx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
+                atmoCtx.fillStyle = `rgba(56, 189, 248, ${m.alpha})`;
+                atmoCtx.fill();
+
+                m.x += m.vx;
+                m.y += m.vy;
+                if (m.y < 0) m.y = atmoCanvas.height;
+                if (m.x < 0) m.x = atmoCanvas.width;
+                if (m.x > atmoCanvas.width) m.x = 0;
+            });
+
+            requestAnimationFrame(renderAtmosphere);
+        }
+
+        window.addEventListener('resize', initAtmosphere);
+
+        window.onload = function() {
+            initAtmosphere();
+            renderAtmosphere();
+        };
+    </script>
+</body>
+</html>
