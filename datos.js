@@ -235,16 +235,16 @@ window.PEREGRINO_EPISODIOS = [
         expediente: 'EXP-11',
         etiqueta: 'CAPÍTULO 11',
         temporada: 'Temporada 1',
-        titulo: '',
-        sinopsis: '',
-        categoriaExpediente: '',
-        resumenExpediente: '',
+        titulo: 'El Expreso de Medianoche, los Evaporados y el Caso de Hannah Upp',
+        sinopsis: 'En el final de temporada, el Peregrino invita al nocturno a subir a un tren sin línea ni destino, entre pasajeros que han borrado su nombre, para preguntarse qué queda de una persona cuando decide —o su mente decide por ella— desaparecer.',
+        categoriaExpediente: 'Evaporados, Fuga Disociativa y Final de Temporada',
+        resumenExpediente: 'Expediente final de la temporada: el viaje en el Expreso de Medianoche, la explicación de los jōhatsu y la fuga disociativa, y el caso real de Hannah Upp, la mujer que desapareció tres veces.',
         fechaEstreno: '2027-02-17T21:00:00+01:00',
         duracion: '',
-        portada: '',
+        portada: 'portada-cap11.jpg',
         ivooxUrl: 'https://go.ivoox.com/sq/3253800',
         spotifyUrl: 'https://open.spotify.com/show/0glqiLXPCzLO9HqSoz14Kx?si=0c21705f3d594815',
-        expedienteUrl: '',
+        expedienteUrl: 'expediente-11.html',
         voces: 'Serafín'
     }
 ];
