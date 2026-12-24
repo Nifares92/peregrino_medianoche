@@ -282,7 +282,7 @@
         </section>
 
         <!-- =====================================================================
-         4. ÚLTIMO EPISODIO EN EMISIÓN (CAPÍTULO 6)
+         4. ÚLTIMO EPISODIO EN EMISIÓN
          ===================================================================== -->
         <section id="en-emision" class="relative py-16 sm:py-24">
             <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -298,52 +298,9 @@
                     </a>
                 </div>
 
-                <article class="noir-card rounded-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 shadow-card-dark bg-[#0e1929]/90 border border-spectral/25">
-                    
-                    <div class="lg:col-span-5 relative min-h-[260px] sm:min-h-[300px] bg-abyss border-b lg:border-b-0 lg:border-r border-spectral/20 overflow-hidden flex flex-col justify-end p-5 select-none">
-                        <div class="absolute inset-0 w-full h-full overflow-hidden">
-                            <img src="portada-cap6.jpg" alt="El Doble, Fracturas de la Identidad y el Caso de Madame M." class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
-                        </div>
-                        <div class="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-abyss/80 to-transparent"></div>
-                    </div>
-
-                    <div class="lg:col-span-7 p-6 sm:p-9 flex flex-col justify-between">
-                        <div>
-                            <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
-                                <span class="px-3 py-1 rounded-full text-xs font-medium bg-emerald-500/15 text-emerald-300 border border-emerald-400/35 flex items-center gap-1.5">
-                                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
-                                    Publicado · En emisión
-                                </span>
-                                <span class="font-cinzel text-[10px] sm:text-xs font-bold tracking-[0.16em] sm:tracking-[0.2em] text-spectral uppercase bg-midnight/80 px-3 py-1 rounded-lg border border-spectral/30 shadow-spectral">
-                                    CAPÍTULO 6 · Temporada 1
-                                </span>
-                            </div>
-
-                            <h3 class="font-cinzel text-xl sm:text-2xl md:text-3xl font-bold text-bone leading-snug mb-4">
-                                El Doble, Fracturas de la Identidad y el Caso de Madame M.
-                            </h3>
-
-                            <p class="text-silverMuted text-sm sm:text-base leading-relaxed mb-6">
-                                ¿Hasta qué punto podemos confiar en nuestros propios ojos y en el reconocimiento de quienes amamos? En este capítulo de <strong class="text-bone font-medium">El Peregrino de la Medianoche</strong>, exploramos el síndrome de Capgras, la autoscopia especular y el horror a la suplantación, desde la inquietante dramatización de <em>«El Reflejo Ajeno»</em> hasta el caso clínico fundacional de <em class="text-bone font-italic">Madame M.</em> en el París de 1923.
-                            </p>
-
-                            <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-mono text-silverMuted/90 mb-6">
-                                <span>📅 Estreno: 16 de diciembre de 2026</span>
-                                <span>🎧 Duración: 30 min</span>
-                                <span>🎙️ Voces: Serafín</span>
-                            </div>
-                        </div>
-
-                        <div class="pt-5 border-t border-spectral/15 flex flex-wrap items-center gap-3">
-                            <a href="https://open.spotify.com/show/0glqiLXPCzLO9HqSoz14Kx?si=0c21705f3d594815" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-5 py-3 rounded-xl bg-gradient-to-r from-spectral to-electric text-abyss font-cinzel font-bold text-xs tracking-wider uppercase hover:brightness-110 transition-all text-center">
-                                ▶ Escuchar Capítulo 6
-                            </a>
-                            <a href="expediente-06.html" class="w-full sm:w-auto px-5 py-3 rounded-xl bg-abyss border border-spectral/35 text-bone font-cinzel text-xs tracking-wider uppercase hover:border-electric hover:text-electric transition-all text-center">
-                                📂 Expediente EXP-06
-                            </a>
-                        </div>
-                    </div>
-                </article>
+                <div id="ultimoEpisodioContainer">
+                    <!-- Rellenado dinámicamente desde datos.js -->
+                </div>
             </div>
         </section>
     </main>
@@ -377,6 +334,64 @@
     <!-- =====================================================================
          JAVASCRIPT
          ===================================================================== -->
+    <script src="datos.js"></script>
+    <script>
+        function renderUltimoEpisodio() {
+            const contenedor = document.getElementById('ultimoEpisodioContainer');
+            const ep = window.PEREGRINO ? PEREGRINO.ultimoPublicado() : null;
+            if (!contenedor || !ep) return;
+            const esc = PEREGRINO.escaparHTML;
+            contenedor.innerHTML = `
+                <article class="noir-card rounded-2xl overflow-hidden grid grid-cols-1 lg:grid-cols-12 shadow-card-dark bg-[#0e1929]/90 border border-spectral/25">
+                    <div class="lg:col-span-5 relative min-h-[260px] sm:min-h-[300px] bg-abyss border-b lg:border-b-0 lg:border-r border-spectral/20 overflow-hidden flex flex-col justify-end p-5 select-none">
+                        <div class="absolute inset-0 w-full h-full overflow-hidden">
+                            <img src="${esc(ep.portada)}" alt="${esc(ep.titulo)}" class="w-full h-full object-cover hover:scale-105 transition-transform duration-500">
+                        </div>
+                        <div class="absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-abyss/80 to-transparent"></div>
+                    </div>
+
+                    <div class="lg:col-span-7 p-6 sm:p-9 flex flex-col justify-between">
+                        <div>
+                            <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+                                <span class="px-3 py-1 rounded-full text-xs font-medium bg-emerald-500/15 text-emerald-300 border border-emerald-400/35 flex items-center gap-1.5">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-ping"></span>
+                                    Publicado · En emisión
+                                </span>
+                                <span class="font-cinzel text-[10px] sm:text-xs font-bold tracking-[0.16em] sm:tracking-[0.2em] text-spectral uppercase bg-midnight/80 px-3 py-1 rounded-lg border border-spectral/30 shadow-spectral">
+                                    ${esc(ep.etiqueta)} · ${esc(ep.temporada)}
+                                </span>
+                            </div>
+
+                            <h3 class="font-cinzel text-xl sm:text-2xl md:text-3xl font-bold text-bone leading-snug mb-4">
+                                ${esc(ep.titulo)}
+                            </h3>
+
+                            <p class="text-silverMuted text-sm sm:text-base leading-relaxed mb-6">
+                                ${esc(ep.sinopsis)}
+                            </p>
+
+                            <div class="flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-mono text-silverMuted/90 mb-6">
+                                <span>📅 Estreno: ${esc(PEREGRINO.formatearFecha(ep.fechaEstreno))}</span>
+                                ${ep.duracion ? `<span>🎧 Duración: ${esc(ep.duracion)}</span>` : ''}
+                                <span>🎙️ Voces: ${esc(ep.voces)}</span>
+                            </div>
+                        </div>
+
+                        <div class="pt-5 border-t border-spectral/15 flex flex-wrap items-center gap-3">
+                            <a href="${esc(ep.spotifyUrl)}" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-5 py-3 rounded-xl bg-gradient-to-r from-spectral to-electric text-abyss font-cinzel font-bold text-xs tracking-wider uppercase hover:brightness-110 transition-all text-center">
+                                ▶ Escuchar episodio
+                            </a>
+                            ${ep.expedienteUrl ? `<a href="${esc(ep.expedienteUrl)}" class="w-full sm:w-auto px-5 py-3 rounded-xl bg-abyss border border-spectral/35 text-bone font-cinzel text-xs tracking-wider uppercase hover:border-electric hover:text-electric transition-all text-center">
+                                📂 Expediente ${esc(ep.expediente)}
+                            </a>` : ''}
+                        </div>
+                    </div>
+                </article>
+            `;
+        }
+
+        renderUltimoEpisodio();
+    </script>
     <script>
         const mobileMenuBtn = document.getElementById('mobileMenuBtn');
         const mobileMenu = document.getElementById('mobileMenu');
